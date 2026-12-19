@@ -1,0 +1,2269 @@
+[
+  {
+    "name": "asttokens",
+    "version": "3.0.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\0\\4\\8\\0\\004806b0fb647e1403e847bbbddba0c566d3ff7f95bd6d6e7b4be0d9.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\0\\4\\f\\5\\004f51e4cdaa64d7951a6294c47f410a2290cde6415bd52c394181fd.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "soupsieve",
+    "version": "2.10",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\3\\c\\f\\5\\03cf57a08522fb02156327736eb6ef7107b19690b81367262234b645.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jupyterlab",
+    "version": "4.6.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\5\\7\\1\\d\\0571de7c52d79a6f44b5ab28f0f5ed124246743f371545ccbad21eeb.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "requests",
+    "version": "2.32.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\5\\8\\9\\6\\0589682f53f4c502330bc0fa01138806ce0467c549c2af469b6afb31.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "json5",
+    "version": "0.17.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\6\\7\\0\\d\\0670d0db346fa3f264f4fdda4a9c7c007982eb7aa10f031a3efd6ce9.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\6\\7\\d\\e\\067de891d4624fc09de1c690b01d8bf477f69f0ce81f8101b21b3549.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "seaborn",
+    "version": "0.13.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\8\\7\\e\\e\\087eebaa03e82ab6d4f23229d27869c23e12a1809936b46f07710249.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\a\\6\\b\\7\\0a6b76df38e61ac4e1f757a1132d2c6424dcb9c23751423afee448ac.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "async-lru",
+    "version": "2.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\a\\f\\a\\4\\0afa43673fd6c2c0690183091684a06a9e9c30e701778a054baa641e.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "isoduration",
+    "version": "20.11.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\c\\7\\8\\4\\0c7844a55cd239690ed0feab708f12d050b7a83494a81ff0a92140fe.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "bcrypt",
+    "version": "5.0.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\d\\7\\3\\7\\0d737fcfc0849664d14e4caad2a4866c3dbc9ebadc806e55afbdf549.body",
+    "tags": [
+      "cp39-abi3-win_amd64"
+    ]
+  },
+  {
+    "name": "platformdirs",
+    "version": "4.12.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\e\\0\\5\\b\\0e05be7fe38dbc3b9724abbfd7ec5968eb4b3ed86f5ef4951c1f03d9.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "terminado",
+    "version": "0.18.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\0\\f\\1\\3\\b\\0f13ba59d760fa8d4c408dce2a84306f622b4e773026aca615ec244c.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jsonschema",
+    "version": "4.26.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\1\\2\\7\\e\\1127e3d2d646b8b978b6f86221cfed3abb713e990a117406d3ce6b47.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "notebook",
+    "version": "7.6.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\3\\7\\1\\5\\137158371201b16316a372ccf4813954fc3be973b7127c1f76a633ac.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "python-json-logger",
+    "version": "4.2.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\4\\0\\1\\d\\1401d4231ff76796c64070298b3cdbcaab98a37d541474297b0e8d9c.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "nbclient",
+    "version": "0.11.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\4\\2\\5\\d\\1425d2ba60433ea7d94d37b9c8103cdca176d1cca17126d5f2c05d54.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "httpx",
+    "version": "0.28.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\4\\a\\a\\f\\14aaf7643dce3f389cfaa2f24beba9e2d02071e4624c02c288b2a440.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "httpcore",
+    "version": "1.0.9",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\6\\0\\d\\3\\160d3e8f69a7eca4743b16bea3eecb80155f94e8435ce6481997004c.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pyzmq",
+    "version": "27.2.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\8\\1\\f\\b\\181fbf4afec80c856dbcd12f7035a880adb2fcc6695b9b5853a4fb54.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "pydantic",
+    "version": "2.10.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\9\\0\\8\\b\\1908b35d352bd979da8c2e3af8345fa54b3ca0e9c318fceb262f68b4.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "fastapi",
+    "version": "0.136.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\c\\8\\6\\4\\1c86492d6acbc5af64318c535960c6d5478c385252e490d1f93b749d.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jsonpointer",
+    "version": "3.1.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\c\\c\\4\\5\\1cc455737ed6cac4380f1ca802f9f660a87adbc732ff787e825a9829.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "bcrypt",
+    "version": "4.0.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\d\\0\\f\\8\\1d0f8aa8d5c4d5f6794bdf09378c3c11a2d435a02aabb071af7a52bb.body",
+    "tags": [
+      "cp36-abi3-win_amd64"
+    ]
+  },
+  {
+    "name": "pywinpty",
+    "version": "3.0.5",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\1\\f\\8\\0\\5\\1f805d46b88ebe99937d35b6d5b6fb5280780be36c5c7bbd6607c69f.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "uri-template",
+    "version": "1.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\2\\1\\e\\3\\4\\21e34b457867acda24f5dc3b677dac1a5be6b49a54795a48864124d6.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pydantic-settings",
+    "version": "2.7.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\2\\1\\f\\4\\3\\21f4381204914ab1c34d37f9c7457d1966b3dadc00f5d810054a419b.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.47.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\2\\2\\9\\5\\a\\2295a2c74cad373566f8358dd1d65ea4e71b579f92820573b51e9ee1.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\2\\5\\6\\4\\d\\2564daecc5e4c9050102b5a1cb20d777932e07891534bb8d6d5d4597.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.34.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\2\\6\\a\\8\\3\\26a83dc955360e722bd2bb4cd9069eeda682207e5d9c71d5d7925fda.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "python-multipart",
+    "version": "0.0.28",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\2\\8\\2\\f\\0\\282f08b22954480d56e2a43dfdf9fa146cd19836881ec03aec4610b3.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "requests",
+    "version": "2.33.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\2\\b\\4\\a\\8\\2b4a8461b0c542cab777b0b365023942af997bbb25607ac8b3782391.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "matplotlib-inline",
+    "version": "0.2.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\2\\c\\b\\f\\c\\2cbfcb3c43dfe4d68d7e7a63d83ce47abe237b857b71d7f73288f8b1.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\2\\e\\0\\b\\1\\2e0b104156b59fc95cf18a269ffed21374c7d170902fa4d96c00004d.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "starlette",
+    "version": "0.41.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\3\\0\\7\\0\\4\\30704268132800f8e166386bab39a33525dd32c66e8e8541402dd524.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "psycopg2-binary",
+    "version": "2.9.12",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\3\\0\\e\\3\\5\\30e3505386e7af5716872fe790624740e4a986555ac8ed70103bdcde.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\3\\0\\e\\f\\1\\30ef132248ab98ab0a92d2d15ee6957bdad5542ffbb630d3a32f7721.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jupyter_server",
+    "version": "2.21.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\3\\3\\a\\5\\3\\33a53b361956a38ccf6eafa08638c4e5952c2c62bafaab5e399d960b.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pydantic",
+    "version": "2.13.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\3\\9\\1\\9\\3\\3919357eca09f893629eedf3827f88304089b78068de804a1fd32edd.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "traitlets",
+    "version": "5.16.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\3\\c\\f\\9\\9\\3cf9972d7e183f32267558a027dd05bbc91bc7b7ca370b2511934842.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "six",
+    "version": "1.17.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\4\\0\\0\\d\\b\\400db3c9a550719d76958c9c597bfbff6eb98533f684c02cc870de92.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "certifi",
+    "version": "2026.7.22",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\4\\1\\9\\6\\f\\4196fb32cd5477509fa68e914f1472976a27100798a6d4a646f26472.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pure_eval",
+    "version": "0.2.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\4\\2\\0\\3\\4\\42034c7c91e5dbbe04894ec38f1c44a060efee67e7349bae4cfb1412.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "numpy",
+    "version": "2.2.6",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\4\\6\\1\\c\\9\\461c948935e6f712fa21a8f886d89d60fed0c365f834236419b9779f.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "platformdirs",
+    "version": "4.11.12",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\4\\6\\f\\3\\e\\46f3e3c8fc4c069bbd56ac87e5758c29ea2c8d9eb3c4f4d9dce54cf2.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "python-dotenv",
+    "version": "1.0.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\4\\8\\1\\2\\b\\4812b02ad4ae2a0980c69c18fb91c898c181c9cef24b4b134327ac2e.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "email-validator",
+    "version": "2.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\4\\9\\1\\f\\6\\491f63d55e65a3f4cd4638d5b2c02343762ccb43161830c0e74f31c9.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pycparser",
+    "version": "3.11",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\4\\9\\f\\d\\9\\49fd9686b2e0f83fd9282d1e6f5b2ce736be30eec0897bdb95b8bf16.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "argon2-cffi-bindings",
+    "version": "26.1.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\4\\e\\8\\1\\1\\4e811ddcc8ea5f676a62547e353b41c54407087c3ed843fc607197c9.body",
+    "tags": [
+      "cp310-abi3-win_amd64"
+    ]
+  },
+  {
+    "name": "json5",
+    "version": "0.15.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\5\\3\\6\\b\\0\\536b08dbd91ce5e80e61d702726d8b1f6dc24df8a2b16af535d0deaa.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "idna",
+    "version": "3.20",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\5\\5\\7\\8\\f\\5578f04015bc72d34ccff0865612606d646694de3865112ddef4292f.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "nbconvert",
+    "version": "7.17.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\5\\6\\5\\7\\e\\5657e45cda534763e577a23258038fcd618e348939434476354d87a2.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "nbconvert",
+    "version": "7.17.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\5\\8\\3\\4\\8\\5834803e85d066d13901dc018a798cc830bf78800cf44609058245c7.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "fastjsonschema",
+    "version": "2.22.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\5\\a\\e\\4\\6\\5ae462443c0005c30737a4ba1e420786e1a04aed8c8f017140f0eafa.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\5\\d\\e\\7\\4\\5de74aa606aaf8588141cbe765382839ecb0982f091a947770ca6fa8.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "rfc3987-syntax",
+    "version": "1.1.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\5\\e\\c\\4\\5\\5ec45928c36dc1f6cd300afc0529ecb35e9441005b5b1ba7a5052d44.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jupyter_builder",
+    "version": "1.2.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\3\\9\\d\\9\\639d9b31d079a2ee14c3e1a0a4978c73980505f361c4b6811903b62f.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jupyter_core",
+    "version": "5.9.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\4\\1\\b\\0\\641b049a1c8d28f6c0248a858726a0660819f081e11bc493dcf64483.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "bleach",
+    "version": "6.4.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\6\\4\\6\\d\\6646d827b1d6dc07637f58bc0b06972e40fd2f170e6b81d1469f30df.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\6\\7\\f\\0\\667f0c16a1e37bd445b7daee637f31bb6b7350b3bcdf88833df71c7f.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "babel",
+    "version": "2.18.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\7\\b\\4\\6\\67b467320339dfcabb11635040cf2decbddb949ea2c8183a7cf507a6.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pandas",
+    "version": "2.3.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\8\\1\\7\\1\\68171737507c589b94841076363bd1a12bede81737d90ed2f78f1eeb.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "tomli",
+    "version": "2.5.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\a\\3\\0\\2\\6a3023978b67bd95fe48fba14c9d7ad98ffb88b07c1ce288aadc4e58.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "notebook_shim",
+    "version": "0.2.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\c\\0\\3\\9\\6c039f5ac321ecb96d7061ec6aacb2df96e167cdf4c1ac296c468056.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "cycler",
+    "version": "0.12.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\c\\6\\e\\e\\6c6eeaf6757edbde690577822daacaba826c2b12ce67b57b33e8021d.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "Django",
+    "version": "5.2.18",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\e\\d\\3\\f\\6ed3fff575dad137f36b422a205d12e57dcdd9c6fc5585d284b241cf.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jupyter_client",
+    "version": "8.10.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\6\\f\\3\\d\\1\\6f3d138ea1fbae4f7130cfedfd96e371325cfe683b5ef4c671b59457.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "fonttools",
+    "version": "4.65.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\0\\7\\3\\e\\7073e7944f3503d0a1746274a27fb2ed8801ad31687aacfb6bc4e4ec.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "comm",
+    "version": "0.2.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\0\\d\\d\\e\\70dde99d7cb256be05550b66f60781185030b6e63a40f406ffb4bf98.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pillow",
+    "version": "12.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\2\\6\\e\\6\\726e655c42fdaa261b05a7a0c47c175d5f8f27a60ee86c594e0613f4.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "exceptiongroup",
+    "version": "1.3.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\2\\7\\1\\d\\7271d4c0bfd6147a98a3979120c2c8d78733980ceb9db732d107c4cb.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "nest-asyncio2",
+    "version": "1.7.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\3\\0\\a\\9\\730a9a987b04036d7eea26b42def96d1c848a06d4d48110b133c4e99.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "dnspython",
+    "version": "2.8.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\3\\2\\6\\0\\73260a371c0ec3a8a6f6fc942860f6eb06558ed7ac313c5720b47908.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jupyter_server_terminals",
+    "version": "0.5.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\4\\f\\8\\c\\74f8c470051b93b60c1cb17a70ea7fa5490307dcdb548364962cc111.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jupyter-events",
+    "version": "0.12.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\5\\1\\9\\4\\75194979c72f325905e073cec00df5c5974868cfd98929b9bf29d1b0.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "tzdata",
+    "version": "2026.5",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\6\\3\\0\\6\\7630675b410b4fafd3f98eb387d48684b922c670c1841564ccfdf3a7.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "ipykernel",
+    "version": "7.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\6\\3\\1\\2\\76312ba0df37288cec51a08650fa8624f551b5d5b40762e26865a166.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pydantic-settings",
+    "version": "2.14.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\6\\3\\d\\f\\763df118edf9ebb74a2c6ed25bccfba081b416d6e67ffbf57abd044a.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "starlette",
+    "version": "1.0.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\8\\c\\3\\a\\78c3a2c6e4525ff6fd6efc51523a901ada28ea53239d81eb0709f929.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "tinycss2",
+    "version": "1.5.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\9\\9\\a\\5\\799a5dd8d8db0fdf39fe88fb8deb1f278b8ba418e868a8d5aaf30138.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "python-dateutil",
+    "version": "2.9.0.post0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\d\\0\\6\\d\\7d06ddc2f8070ce09a5a2290e2020c460e8ab32b6a2c6b69fc06e979.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "rfc3986-validator",
+    "version": "0.1.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\7\\d\\2\\b\\5\\7d2b5191b90f853e480cd72b2bc6aff0b4cfe68e31c8c8e2e85a8365.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jedi",
+    "version": "0.20.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\8\\0\\7\\8\\e\\8078e92b0b202235ee4551134ba00861de89ebe8d3323ded451143b3.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "psycopg2-binary",
+    "version": "2.9.10",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\8\\1\\e\\2\\4\\81e240a316a962ae9af7184a8a6bd0610888836cf5e995938b7347fc.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "webencodings",
+    "version": "0.6.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\8\\2\\7\\b\\d\\827bdc9b3f9c9e2801891b1ecdf7383860eda5c43227d3d5aa138abe.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "python-jose",
+    "version": "3.5.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\8\\3\\1\\a\\6\\831a6b12e82ee1e60d77172c4abb1a140340a5ba530ba2619b84a9ec.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "annotated-doc",
+    "version": "0.0.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\8\\6\\1\\4\\a\\8614a6e8a4ad9aa5595a607eb8f7a0d8a8f7a7a34cff9540f443a21f.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "email_validator",
+    "version": "2.2.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\8\\8\\c\\e\\0\\88ce058c8ef8ff867a5dc7faa498d5b6aa7c830642b5bc2c335a2765.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "urllib3",
+    "version": "2.6.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\8\\8\\f\\0\\6\\88f06a944c734c3736badbb02d887cddfeb74de4f837c06db79e749c.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.27.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\8\\f\\3\\b\\f\\8f3bf5638d8453cb8039cd06cc2b04b38f3f137f8d834bb0cbf090fe.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "cffi",
+    "version": "2.1.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\8\\f\\8\\4\\8\\8f84823a2f60dd2a1fdfea06701f926be2d06f3c6f10586596b599b7.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "jupyter-lsp",
+    "version": "2.3.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\9\\1\\3\\f\\d\\913fd9288223a1e80dce75d294435035a3b7a8b07a5e8a0c7e64fef6.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jupyterlab_pygments",
+    "version": "0.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\9\\1\\9\\4\\3\\919436303d24131f52ccf389a6ec239a9992eaab51d6a6081219d4ab.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "python-multipart",
+    "version": "0.0.20",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\9\\2\\6\\7\\b\\9267b4dc7d5e31b6b729618e8f13fb0b456ba9ab0df236db3830f7de.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "python-dotenv",
+    "version": "1.2.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\9\\3\\1\\d\\d\\931dd4b51a80ffc83a0ce2caffcc883124ae68a310fbc8bfac06086d.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "beautifulsoup4",
+    "version": "4.15.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\9\\7\\a\\f\\5\\97af519bec8215243ad0f103db0f3368e7dba5487b611022af3781c6.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "referencing",
+    "version": "0.37.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\9\\8\\0\\6\\4\\9806464430c23d93c717be0a494a22ece76de403154ebf770ebd0e44.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "prompt_toolkit",
+    "version": "3.0.53",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\9\\a\\9\\7\\a\\9a97ae9e6c46d1ed1a91b9c60ea5ac0925fd6b4cd080ac41e68138b6.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "lark",
+    "version": "1.3.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\9\\c\\e\\7\\a\\9ce7a860da9b6b3798c5a312f3057dc955923a25e003eea6845924bd.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pip",
+    "version": "26.2.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\9\\f\\a\\b\\0\\9fab04744e4e1824a6b06449d0590e913af826008f5edb725746a635.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "kiwisolver",
+    "version": "1.5.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\a\\1\\a\\8\\6\\a1a86ff37c4cdaa87aa6e16e3bf0d7203a08c0ce688b0ac02d42afcd.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "wcwidth",
+    "version": "0.9.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\a\\7\\b\\0\\1\\a7b01d4e593f5a49091160f9037be5f053d2e5d0419df407d8067326.body",
+    "tags": [
+      "cp310-abi3-win_amd64"
+    ]
+  },
+  {
+    "name": "prometheus_client",
+    "version": "0.26.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\a\\8\\7\\e\\5\\a87e5f3180056a445f585f60805d5ccd7b2556f81730b75ee017fb57.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pandocfilters",
+    "version": "1.5.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\a\\8\\e\\6\\a\\a8e6aaf8a0b1446aea19243e08f78fc32651d4c06f7498a04b17fcbe.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "numpy",
+    "version": "1.26.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\a\\a\\a\\8\\6\\aaa867beada0bf0a3a11309efe040ff505ce59b9545b817f234fea49.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "jedi",
+    "version": "0.20.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\a\\d\\4\\e\\c\\ad4ec3a9ff43fafb878b0db26f106fd717ebbb34e671c139e303e53b.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "packaging",
+    "version": "26.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\1\\1\\9\\0\\b11909f451f61fb29636217082b1c638b177c59eac335e0200a136e6.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "attrs",
+    "version": "26.1.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\1\\4\\e\\c\\b14ec1286f8ec83b268f9c52cdccd1001d22496d6e01ba5b4fd8aeb4.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "rfc3339-validator",
+    "version": "0.1.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\4\\e\\9\\6\\b4e9620d34c4c3af841265cf8b90b558623e1faf947bbd60def37523.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "overrides",
+    "version": "7.7.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\6\\7\\d\\9\\b67d982f4e01a2650b5800dfad6ba9036d28b3c313eb5922d1074ccf.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "fqdn",
+    "version": "1.5.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\6\\b\\b\\c\\b6bbc2b7c1ea7a04359ec0c1c3cd503df601335e8cd2aef8028674ed.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "websocket-client",
+    "version": "1.9.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\7\\2\\e\\8\\b72e8aa04145b13fbf950f3cae130aca058336fb8a3adcf0c4dc60d3.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "defusedxml",
+    "version": "0.7.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\7\\9\\8\\9\\b7989402a05b5fe1a5bdfb1b6916dee8f6d6515db1d5b056f1ac81f2.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "anyio",
+    "version": "4.15.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\7\\d\\9\\a\\b7d9a230086177660ab1ad8f7fa1dc27b263e590ff025ddb48285323.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "nbformat",
+    "version": "5.11.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\a\\9\\5\\8\\ba9585f7a681feea68d246c8d2f17dc074d524a1a5eabc14c8de20a3.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "rpds-py",
+    "version": "0.30.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\b\\c\\d\\a\\6\\bcda6f03c46f747fa4a86cece13fa6886ad95890ada7af23e40788ed.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "ipython",
+    "version": "8.39.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\0\\5\\d\\9\\c05d9fa07da5f39adddc43ea1a9eb01b201881b4169acfcb47ea19a5.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.46.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\4\\1\\f\\1\\c41f1e085a7ed6cb2bc1f4fc619002d9848c06ed35c2a4a7ad664fe7.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "arrow",
+    "version": "1.4.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\6\\a\\e\\6\\c6ae6f8f39fc36cd9b382ca905a2ba9d71d54b4e73af991ecfe71c4f.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "executing",
+    "version": "2.2.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\7\\1\\7\\7\\c71776559b3ee58698dc5706d3cba13bee9151852400f9bdb490a166.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jsonschema-specifications",
+    "version": "2025.9.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\9\\2\\3\\4\\c92343c66b0dc7638b486b828ba26c07e51fe308e9da38034706d11f.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "parso",
+    "version": "0.8.7",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\a\\4\\8\\5\\ca4859a3b60e961769907410c9c819bc33a934afa59f143e504c92ac.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "mistune",
+    "version": "3.3.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\a\\e\\8\\8\\cae88bbcc510295e0debd03b00508accde40a2b1f1ebccfa4017f3e2.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "fqdn",
+    "version": "1.6.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\b\\0\\4\\a\\cb04adeae8d5f8b3dea0dac42316c4e2f2e85848dfc87b14507afb01.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "debugpy",
+    "version": "1.8.22",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\b\\3\\5\\7\\cb357454634d0d86b026a38c1363cd88d19e9f208fae249a766f08cf.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "tornado",
+    "version": "6.5.10",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\c\\e\\c\\7\\6\\cec76a913f97853000fbcd5b4a214ff18562199d9ecc3727e8cc68ed.body",
+    "tags": [
+      "cp39-abi3-win_amd64"
+    ]
+  },
+  {
+    "name": "argon2-cffi",
+    "version": "25.1.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\d\\0\\4\\d\\e\\d04de7522a71072cd4beb18043062b2e6b2fa4ba5bac9544461b5f25.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "jsonpointer",
+    "version": "3.2.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\d\\5\\7\\8\\f\\d578fbea70d472abd01ccc3f4677679758803453f9bed2ea4702a3eb.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "wcwidth",
+    "version": "0.9.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\d\\7\\c\\5\\9\\d7c59b62c1de5001f853ae3cf76c9947cf5e1555bf213b1213da0059.body",
+    "tags": [
+      "cp310-abi3-win_amd64"
+    ]
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\d\\8\\7\\4\\9\\d87498713c6bf3fd6cd85abc4629304b110ac53b2ab8bc415c24d41f.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "asgiref",
+    "version": "3.12.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\d\\c\\e\\6\\9\\dce69d8f73c8251e02b4b5b8a5440bfada60eae1458521c73fa55452.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\1\\7\\f\\b\\e17fbb43e51603036658fe03e225cfe5f672c0647477363082e598d4.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pandas",
+    "version": "2.2.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\2\\5\\f\\7\\e25f7d51d2c3244ac05efad553ddef6540774ad98718dbb361ae18ae.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "matplotlib",
+    "version": "3.10.9",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\2\\e\\1\\6\\e2e164dcf890e808fdd7a0f23abd15cf7169260308546a032a2c742e.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "Send2Trash",
+    "version": "2.1.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\3\\6\\e\\9\\e36e95fefc1fd8e769f46df4efcdcca982e55d46b7d6971b0f65be69.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "decorator",
+    "version": "5.3.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\5\\4\\c\\2\\e54c203b04089954d243a72e04a8d5b3689fcfc620c9b127e3447e74.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "stack-data",
+    "version": "0.6.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\5\\9\\9\\b\\e599b6418d10d681ba6db09fb679a0e09e0381cdddc5ba6309439496.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pytz",
+    "version": "2026.5",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\8\\b\\1\\e\\e8b1e51b6e93ce1e49b40800c92115987ff58f3815c4433c38b5d008.body",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "pyparsing",
+    "version": "3.3.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\b\\1\\9\\1\\eb191316105c4d39809788cbc595af2313b33a8242498096126657d4.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "executing",
+    "version": "2.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\d\\6\\b\\9\\ed6b955d0e4fb6cac1b70077c8fae42f7e6fd1d273898216bde262e8.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "SQLAlchemy",
+    "version": "2.0.49",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\e\\2\\7\\e\\ee27e79b1e74246b51e8247a11e92ddc2a36128060a1c28d30bcac7e.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\e\\8\\5\\3\\ee85371023fad9bd01532973a67c7014ac020d0197082e9a4a078d89.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "pydantic-settings",
+    "version": "2.7.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\e\\f\\d\\2\\d\\efd2d63df2c9af21376eebbbf9cedbe8fba169e79accce01f7e6a1c7.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "async-lru",
+    "version": "2.4.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\f\\8\\b\\5\\a\\f8b5a714cd8a0b62142f3cdcad48b907de3dc22db0df53de8ad87c84.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "fastapi",
+    "version": "0.115.6",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\f\\8\\c\\7\\3\\f8c739f9638672620e390a163c4a7580442fa42f3490e5ecab0b93b7.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "webcolors",
+    "version": "25.10.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\f\\a\\4\\1\\1\\fa41103393dbbd2c3da4bd1d878d1abede1b6e7e1a8dca3d6f51fb2a.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "nest-asyncio2",
+    "version": "1.7.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\f\\a\\7\\d\\6\\fa7d650a0ba2861a8dbc72e811a7dd6d1f9c0e18fd3e274d05b2c649.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "SQLAlchemy",
+    "version": "2.0.36",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\f\\a\\9\\6\\e\\fa96e73d6ba2111dc9dcdf1c22ec242ec7a0d07a900f21168d4a137e.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "contourpy",
+    "version": "1.3.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\f\\b\\3\\4\\a\\fb34a872d900294968d1bf837c0379f3e176d47f3f101aceedc7ab11.body",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ]
+  },
+  {
+    "name": "jupyterlab_server",
+    "version": "2.28.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\f\\c\\e\\3\\e\\fce3eccd257609c33bf83b1887f0510b0538c8a4918bfe5cbe6329c7.body",
+    "tags": [
+      "py3-none-any"
+    ]
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http-v2\\f\\e\\b\\b\\3\\febb3f4baa1e932bd4c408e5201aff694a4250bba77d4eae6554f924.body",
+    "tags": [
+      "cp37-abi3-win_amd64"
+    ]
+  },
+  {
+    "name": "asttokens",
+    "version": "3.0.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\0\\4\\8\\0\\004806b0fb647e1403e847bbbddba0c566d3ff7f95bd6d6e7b4be0d9",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\0\\4\\f\\5\\004f51e4cdaa64d7951a6294c47f410a2290cde6415bd52c394181fd",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "watchfiles",
+    "version": "1.1.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\0\\b\\1\\4\\00b141251f6aa2b10b56a6ab29a8e048c60bdbd2a719cb23f96b1d60",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.46.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\3\\8\\a\\5\\038a52ff6f2fac79075c920ed1fac7d873180219af30fe640cc519bb",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "certifi",
+    "version": "2026.2.25",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\6\\9\\2\\0\\06920338a4965470bb832ba925694800e223b1b981e0345ba1c9929a",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "fastapi",
+    "version": "0.116.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\7\\b\\9\\b\\07b9b944058109879c72bc45865a81f12f0345840d42b9fe1ceaab78",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "seaborn",
+    "version": "0.13.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\8\\7\\e\\e\\087eebaa03e82ab6d4f23229d27869c23e12a1809936b46f07710249",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "click",
+    "version": "8.3.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\9\\e\\8\\d\\09e8d49d90cf63602446195abdd4acc84858ac09aa349cdf244340a8",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "iniconfig",
+    "version": "2.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\c\\b\\f\\f\\0cbfff75291f05c16794a4e2c6c63bcb459c017712a63fb22148cd22",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.7.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\d\\d\\c\\c\\0ddcc4d907dd4d8c3307074b6869d260abb891f5178579de5abe7eff",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "platformdirs",
+    "version": "4.12.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\e\\0\\5\\b\\0e05be7fe38dbc3b9724abbfd7ec5968eb4b3ed86f5ef4951c1f03d9",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pluggy",
+    "version": "1.6.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\0\\e\\d\\3\\3\\0ed336d749e009fe1267c844e36c442e5b3dc645d5eb9865c545b81a",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "httpx",
+    "version": "0.28.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\1\\4\\a\\a\\f\\14aaf7643dce3f389cfaa2f24beba9e2d02071e4624c02c288b2a440",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "httpcore",
+    "version": "1.0.9",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\1\\6\\0\\d\\3\\160d3e8f69a7eca4743b16bea3eecb80155f94e8435ce6481997004c",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pyzmq",
+    "version": "27.2.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\1\\8\\1\\f\\b\\181fbf4afec80c856dbcd12f7035a880adb2fcc6695b9b5853a4fb54",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pydantic",
+    "version": "2.12.5",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\1\\b\\b\\d\\9\\1bbd936ff6515f1868b952626f6423f4e5ac29f54bbb360a9dd57a9c",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "bcrypt",
+    "version": "4.0.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\1\\d\\0\\f\\8\\1d0f8aa8d5c4d5f6794bdf09378c3c11a2d435a02aabb071af7a52bb",
+    "tags": [
+      "cp36-abi3-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "idna",
+    "version": "3.18",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\1\\e\\d\\5\\5\\1ed556defd2a8ab2cc731547ac075b6d45780b497beca6fbad1e4b42",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\2\\5\\6\\4\\d\\2564daecc5e4c9050102b5a1cb20d777932e07891534bb8d6d5d4597",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.34.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\2\\6\\a\\8\\3\\26a83dc955360e722bd2bb4cd9069eeda682207e5d9c71d5d7925fda",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "tomli",
+    "version": "2.4.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\2\\8\\3\\7\\a\\2837a5918b0bed1201770081f5513a64d8099fd74dcb7a9fe856fcf7",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "psycopg",
+    "version": "3.2.9",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\2\\b\\6\\0\\b\\2b60b77912ba0cb3054e41cfb05a09fbf51847e5abcd642b341cb1b0",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "tzdata",
+    "version": "2026.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\2\\c\\2\\6\\4\\2c26455a2c00dd9b31c49946767f40932d20f43427464d60427cc36e",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "idna",
+    "version": "3.11",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\2\\c\\5\\0\\9\\2c5093416a6abc33fb0ff1433322d374c320a79a2ce63946a0a9ddf3",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "matplotlib-inline",
+    "version": "0.2.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\2\\c\\b\\f\\c\\2cbfcb3c43dfe4d68d7e7a63d83ce47abe237b857b71d7f73288f8b1",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "psycopg2-binary",
+    "version": "2.9.12",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\3\\0\\e\\3\\5\\30e3505386e7af5716872fe790624740e4a986555ac8ed70103bdcde",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\3\\0\\e\\f\\1\\30ef132248ab98ab0a92d2d15ee6957bdad5542ffbb630d3a32f7721",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pydantic",
+    "version": "2.13.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\3\\9\\1\\9\\3\\3919357eca09f893629eedf3827f88304089b78068de804a1fd32edd",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pydantic",
+    "version": "2.13.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\3\\a\\1\\3\\f\\3a13fdb866110eec74a7fe77b4ae225ba31ec6ebdd5205f8a53cfbd6",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "traitlets",
+    "version": "5.16.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\3\\c\\f\\9\\9\\3cf9972d7e183f32267558a027dd05bbc91bc7b7ca370b2511934842",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "passlib",
+    "version": "1.7.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\3\\d\\8\\c\\3\\3d8c3b9271dbd7b4b02bd48dcabec30951586af258cd3af9ac468a76",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "six",
+    "version": "1.17.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\4\\0\\0\\d\\b\\400db3c9a550719d76958c9c597bfbff6eb98533f684c02cc870de92",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pure_eval",
+    "version": "0.2.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\4\\2\\0\\3\\4\\42034c7c91e5dbbe04894ec38f1c44a060efee67e7349bae4cfb1412",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "alembic",
+    "version": "1.16.5",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\4\\2\\6\\7\\b\\4267bc8e02cf3c0926f9fadd92f8da737e204b12f941290c9719349b",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "email-validator",
+    "version": "2.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\4\\9\\1\\f\\6\\491f63d55e65a3f4cd4638d5b2c02343762ccb43161830c0e74f31c9",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "anyio",
+    "version": "4.14.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\5\\6\\d\\c\\2\\56dc2d5d5751930c8e672f7cefbb3f805a1cfcf1448765663053f771",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.46.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\5\\9\\0\\f\\4\\590f4c1fccbcb1ed6437a50cc1437906be6ceb39bd250f1b618f1bb4",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\5\\d\\e\\7\\4\\5de74aa606aaf8588141cbe765382839ecb0982f091a947770ca6fa8",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.35.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\6\\0\\2\\c\\8\\602c82d03e5c468c173e00d4d15c32b8d53a766083b31d7da0479e2d",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "jupyter_core",
+    "version": "5.9.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\6\\4\\1\\b\\0\\641b049a1c8d28f6c0248a858726a0660819f081e11bc493dcf64483",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "cffi",
+    "version": "2.0.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\6\\b\\2\\2\\2\\6b2229031008177839aaa82fe7c8f3a0eb4e8c7f9959a2028d120f54",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "cryptography",
+    "version": "48.0.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\6\\b\\5\\0\\c\\6b50ce166458d0d8730b50976a330b9ae9c0c6573b63b50afd441225",
+    "tags": [
+      "cp39-abi3-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "cycler",
+    "version": "0.12.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\6\\c\\6\\e\\e\\6c6eeaf6757edbde690577822daacaba826c2b12ce67b57b33e8021d",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "jupyter_client",
+    "version": "8.10.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\6\\f\\3\\d\\1\\6f3d138ea1fbae4f7130cfedfd96e371325cfe683b5ef4c671b59457",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "fonttools",
+    "version": "4.65.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\0\\7\\3\\e\\7073e7944f3503d0a1746274a27fb2ed8801ad31687aacfb6bc4e4ec",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "comm",
+    "version": "0.2.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\0\\d\\d\\e\\70dde99d7cb256be05550b66f60781185030b6e63a40f406ffb4bf98",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pillow",
+    "version": "12.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\2\\6\\e\\6\\726e655c42fdaa261b05a7a0c47c175d5f8f27a60ee86c594e0613f4",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "exceptiongroup",
+    "version": "1.3.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\2\\7\\1\\d\\7271d4c0bfd6147a98a3979120c2c8d78733980ceb9db732d107c4cb",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "dnspython",
+    "version": "2.8.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\3\\2\\6\\0\\73260a371c0ec3a8a6f6fc942860f6eb06558ed7ac313c5720b47908",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "starlette",
+    "version": "0.50.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\5\\a\\7\\2\\75a72bf495988e1d7caccb4d8cbde909022959e44b8192b3eb047797",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "tzdata",
+    "version": "2026.5",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\6\\3\\0\\6\\7630675b410b4fafd3f98eb387d48684b922c670c1841564ccfdf3a7",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "ipykernel",
+    "version": "7.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\6\\3\\1\\2\\76312ba0df37288cec51a08650fa8624f551b5d5b40762e26865a166",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "Pygments",
+    "version": "2.20.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\7\\4\\6\\9\\77469a77c0c5007f8e0ef36b73b2bdb8cbe7d9c8be102fd7d4efaf35",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "python-dotenv",
+    "version": "1.1.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\8\\f\\2\\6\\78f260d380cf1e5f8faf8bbf77d3ce49549ea70c3f5a423b7b0563cf",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "websockets",
+    "version": "16.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\9\\a\\b\\8\\79ab8c5fd6f96d8fd20d218c0aa483610ea361d15243632b563b1313",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "python-dateutil",
+    "version": "2.9.0.post0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\d\\0\\6\\d\\7d06ddc2f8070ce09a5a2290e2020c460e8ab32b6a2c6b69fc06e979",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "starlette",
+    "version": "0.47.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\e\\1\\a\\4\\7e1a4942ae9158be983b30d25e8f85693e9ceabd393f0a2a8c8c0402",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "packaging",
+    "version": "26.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\f\\8\\0\\1\\7f801e82724f0fdeee11bdc511dadc07510b48ba9816f4cffcdc18d1",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "httptools",
+    "version": "0.7.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\7\\f\\e\\9\\c\\7fe9c3aab07049514c609dd8ba8cab138cac76455911e01e4a32e55b",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "fastapi",
+    "version": "0.137.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\8\\0\\2\\8\\3\\80283eed69349468ee81cbdd27a06cb6cf448a6deeafa2d43b6e2410",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "jedi",
+    "version": "0.20.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\8\\0\\7\\8\\e\\8078e92b0b202235ee4551134ba00861de89ebe8d3323ded451143b3",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "SQLAlchemy",
+    "version": "2.0.51",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\8\\1\\9\\a\\8\\819a86876ebac4d9ef295c6c69dbd2c9bbf4f8b4269fb4d70438d23c",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "python-jose",
+    "version": "3.5.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\8\\3\\1\\a\\6\\831a6b12e82ee1e60d77172c4abb1a140340a5ba530ba2619b84a9ec",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pytest",
+    "version": "8.4.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\8\\3\\4\\8\\9\\8348927db33d55f5900cd699ee32154eb057928d82d9742797665347",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "annotated-doc",
+    "version": "0.0.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\8\\6\\1\\4\\a\\8614a6e8a4ad9aa5595a607eb8f7a0d8a8f7a7a34cff9540f443a21f",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pip",
+    "version": "26.2.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\8\\9\\1\\7\\2\\89172e1b67e9e3c9854025385bfb7d37adaa89601789d98df17ff2ea",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "python-multipart",
+    "version": "0.0.32",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\9\\0\\c\\0\\7\\90c0796e5f4107b06c2f6e8e95268bc6f7cb2d9d1efc01762590ba7a",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "python-dotenv",
+    "version": "1.2.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\9\\3\\1\\d\\d\\931dd4b51a80ffc83a0ce2caffcc883124ae68a310fbc8bfac06086d",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pycparser",
+    "version": "3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\9\\4\\d\\0\\2\\94d022fb6c12e6dc453f3090252f397a80e9c2dbb7341fb45c1b150f",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "psycopg-binary",
+    "version": "3.2.9",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\9\\7\\e\\8\\0\\97e80cfbe8289692e404ebb08916e8a5b5ab77460b17c5972c09618a",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "prompt_toolkit",
+    "version": "3.0.53",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\9\\a\\9\\7\\a\\9a97ae9e6c46d1ed1a91b9c60ea5ac0925fd6b4cd080ac41e68138b6",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "greenlet",
+    "version": "3.4.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\9\\b\\b\\7\\7\\9bb775b0e419221903bab149cb19aefa2acb04cb0a363016a1aadd7d",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pip",
+    "version": "26.2.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\9\\f\\a\\b\\0\\9fab04744e4e1824a6b06449d0590e913af826008f5edb725746a635",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "kiwisolver",
+    "version": "1.5.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\a\\1\\a\\8\\6\\a1a86ff37c4cdaa87aa6e16e3bf0d7203a08c0ce688b0ac02d42afcd",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "starlette",
+    "version": "1.3.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\a\\7\\1\\5\\e\\a715e58259dfa8c3960efac51ef08aed8a1c497b16ecb98c8c09d92e",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "Mako",
+    "version": "1.3.11",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\a\\9\\b\\3\\8\\a9b381d1cff44f0d5e40affd7fe8313469e20b8a811002b321f52c8c",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "numpy",
+    "version": "1.26.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\a\\a\\a\\8\\6\\aaa867beada0bf0a3a11309efe040ff505ce59b9545b817f234fea49",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "idna",
+    "version": "3.13",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\a\\c\\b\\4\\e\\acb4e40f64eef2a73d680e437d7e413b10909b60941ff39f0528cce7",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "click",
+    "version": "8.4.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\a\\f\\2\\9\\f\\af29feb3d93cb03190397ce919a96d795669e4f05d0c1e5af7d6405c",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "packaging",
+    "version": "26.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\b\\1\\1\\9\\0\\b11909f451f61fb29636217082b1c638b177c59eac335e0200a136e6",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "bcrypt",
+    "version": "4.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\b\\4\\2\\0\\2\\b4202680d508c9ca6addf4b636b58cdd1f44a7a87c8e2ca8789fac51",
+    "tags": [
+      "cp39-abi3-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\b\\9\\4\\b\\0\\b94b0c49475d0191ab1e8546c5f7c97067652d67634c714b20cc47aa",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pydantic-settings",
+    "version": "2.10.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\b\\f\\a\\4\\d\\bfa4d9325a7023d22d2721cee06b3d28713e0bc6f7dfaa86982ca567",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "ipython",
+    "version": "8.39.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\c\\0\\5\\d\\9\\c05d9fa07da5f39adddc43ea1a9eb01b201881b4169acfcb47ea19a5",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.49.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\c\\2\\2\\d\\7\\c22d730bc4138cfb1b07c3dffe3dc212829aafe891219df3280313e2",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.46.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\c\\4\\1\\f\\1\\c41f1e085a7ed6cb2bc1f4fc619002d9848c06ed35c2a4a7ad664fe7",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "anyio",
+    "version": "4.13.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\c\\4\\5\\3\\f\\c453ff933504a00d819fd7456d091635f69e9dd496d9e4037939bdf6",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "parso",
+    "version": "0.8.7",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\c\\a\\4\\8\\5\\ca4859a3b60e961769907410c9c819bc33a934afa59f143e504c92ac",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "debugpy",
+    "version": "1.8.22",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\c\\b\\3\\5\\7\\cb357454634d0d86b026a38c1363cd88d19e9f208fae249a766f08cf",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "tornado",
+    "version": "6.5.10",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\c\\e\\c\\7\\6\\cec76a913f97853000fbcd5b4a214ff18562199d9ecc3727e8cc68ed",
+    "tags": [
+      "cp39-abi3-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "wcwidth",
+    "version": "0.9.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\d\\7\\c\\5\\9\\d7c59b62c1de5001f853ae3cf76c9947cf5e1555bf213b1213da0059",
+    "tags": [
+      "cp310-abi3-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\d\\8\\7\\4\\9\\d87498713c6bf3fd6cd85abc4629304b110ac53b2ab8bc415c24d41f",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "cryptography",
+    "version": "49.0.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\d\\e\\4\\4\\b\\de44b9914a3e633d22af3c8ea414a1d9fe1c8e7fdc32c88babc0ab34",
+    "tags": [
+      "cp39-abi3-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pyasn1",
+    "version": "0.6.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\0\\1\\5\\d\\e015d7188c5f473c2efb7a02eecf0a00f1157c1cae1c672e8873d0e1",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "ecdsa",
+    "version": "0.19.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\0\\9\\0\\2\\e09027c0ce3c27eebbd3dc5b011fb07b7a04c424c1b0bc60ed218091",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.15.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\0\\b\\4\\f\\e0b4f4d1d5b8bb8b844f230fb9255eeabd73b4bd6598e826c4219d4f",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\1\\7\\f\\b\\e17fbb43e51603036658fe03e225cfe5f672c0647477363082e598d4",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "rsa",
+    "version": "4.9.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\2\\3\\7\\7\\e23770b55e23c2536a748a013d9be5f283d2049cb684400b0b53bd58",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pandas",
+    "version": "2.2.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\2\\5\\f\\7\\e25f7d51d2c3244ac05efad553ddef6540774ad98718dbb361ae18ae",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "matplotlib",
+    "version": "3.10.9",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\2\\e\\1\\6\\e2e164dcf890e808fdd7a0f23abd15cf7169260308546a032a2c742e",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "decorator",
+    "version": "5.3.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\5\\4\\c\\2\\e54c203b04089954d243a72e04a8d5b3689fcfc620c9b127e3447e74",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "stack-data",
+    "version": "0.6.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\5\\9\\9\\b\\e599b6418d10d681ba6db09fb679a0e09e0381cdddc5ba6309439496",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pytz",
+    "version": "2026.5",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\8\\b\\1\\e\\e8b1e51b6e93ce1e49b40800c92115987ff58f3815c4433c38b5d008",
+    "tags": [
+      "py2-none-any",
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "greenlet",
+    "version": "3.5.1",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\9\\5\\3\\5\\e95350d9737057632fd055484cf2d13a0d8895ebcdd7b703a18aa92f",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pyparsing",
+    "version": "3.3.3",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\b\\1\\9\\1\\eb191316105c4d39809788cbc595af2313b33a8242498096126657d4",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "executing",
+    "version": "2.3.0",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\e\\d\\6\\b\\9\\ed6b955d0e4fb6cac1b70077c8fae42f7e6fd1d273898216bde262e8",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "SQLAlchemy",
+    "version": "2.0.43",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\f\\0\\b\\7\\3\\f0b7314da39061bb6d971b2fc3284e2ad0adb6234b82f5f48ca2d0b1",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "fastapi",
+    "version": "0.124.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\f\\4\\c\\2\\2\\f4c222f238de1b1b9668936ff00e8648ce5cfa4be99d0ffcc0986c0e",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "fastapi",
+    "version": "0.115.6",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\f\\8\\c\\7\\3\\f8c739f9638672620e390a163c4a7580442fa42f3490e5ecab0b93b7",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "nest-asyncio2",
+    "version": "1.7.4",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\f\\a\\7\\d\\6\\fa7d650a0ba2861a8dbc72e811a7dd6d1f9c0e18fd3e274d05b2c649",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "contourpy",
+    "version": "1.3.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\f\\b\\3\\4\\a\\fb34a872d900294968d1bf837c0379f3e176d47f3f101aceedc7ab11",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.41.5",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\f\\b\\e\\9\\b\\fbe9b2f123fb027d722a20594346b739fb7be67726e9155aac6995b9",
+    "tags": [
+      "cp310-cp310-win_amd64"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "click",
+    "version": "8.3.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\f\\d\\6\\a\\d\\fd6ad8d8ce900528848a026ebbe9907321cee99393ac1da260378bda",
+    "tags": [
+      "py3-none-any"
+    ],
+    "legacy": true
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2",
+    "path": "C:\\Users\\mouni\\AppData\\Local\\pip\\Cache\\http\\f\\e\\b\\b\\3\\febb3f4baa1e932bd4c408e5201aff694a4250bba77d4eae6554f924",
+    "tags": [
+      "cp37-abi3-win_amd64"
+    ],
+    "legacy": true
+  }
+]
