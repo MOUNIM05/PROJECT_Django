@@ -1,0 +1,45 @@
+{% extends 'linear_algebra/base.html' %}
+{% load static %}
+{% block title %}{{ topic.short }} · Algèbre linéaire{% endblock %}
+{% block page_title %}{{ topic.short }}{% endblock %}
+{% block content %}
+<nav class="la-breadcrumb" aria-label="Fil d’Ariane"><a href="{% url 'linear_algebra:index' %}">Algèbre linéaire</a><span aria-hidden="true">/</span><span>Partie {{ topic.number }} sur 7</span></nav>
+<nav class="la-topic-nav" aria-label="Parties du chapitre">
+{% for item in topics %}<a href="{% url 'linear_algebra:lesson' item.slug %}" {% if item.slug == topic_slug %}aria-current="page"{% endif %}><span>{{ item.number }}</span>{{ item.short }}</a>{% endfor %}
+</nav>
+<header class="la-lesson-heading"><p class="la-eyebrow">Comprendre la notion</p><h1>{{ topic.title }}</h1><p>{{ topic.description }}</p></header>
+<div class="la-theory-grid">
+    <section class="la-panel"><h2>Définition et formules</h2><p>{{ topic.definition }}</p><div class="la-formulas">{% for formula in topic.formulas %}<div>\[{{ formula }}\]</div>{% endfor %}</div></section>
+    <section class="la-panel"><h2>La méthode</h2><ol class="la-method">{% for step in topic.method %}<li>{{ step }}</li>{% endfor %}</ol><div class="la-application"><h3>Le lien avec l’IA</h3><p>{{ topic.application }}</p></div></section>
+</div>
+<details class="la-panel la-example"><summary>Un exemple corrigé <span>Voir la démarche</span></summary><p class="la-example-description">{{ topic.example_text }}</p>{% include 'linear_algebra/_result.html' with result=example %}</details>
+<section class="la-panel la-calculator" aria-labelledby="calculator-title" id="calculateur">
+    <div class="la-section-heading"><div><p class="la-eyebrow">À vous de manipuler</p><h2 id="calculator-title">Calculateur interactif</h2></div><span class="la-badge">Calcul exact</span></div>
+    <p class="la-input-help" id="coefficient-help">Coefficients : <code>-2</code>, <code>0,5</code>, <code>1/3</code>, <code>sqrt(2)</code>, <code>1+2*i</code>. Dimensions de 1 à {{ form.limit }} ; module des coefficients ≤ 1 000 000.</p>
+    <form method="post" action="#calculateur" id="la-calculator-form" data-api="{% url 'linear_algebra:calculate' topic_slug %}">
+        {% csrf_token %}
+        <button type="submit" name="action" value="calculate" hidden>Calculer</button>
+        <div class="la-presets"><span>Essayer :</span>{% for preset in presets %}<button type="submit" name="preset" value="{{ forloop.counter0 }}" class="la-chip" data-preset="{{ forloop.counter0 }}" formnovalidate>{{ preset.label }}</button>{% endfor %}</div>
+        {{ form.non_field_errors }}
+        <div class="la-editors">
+        {% for editor in form.editors %}
+            <fieldset class="la-editor" data-key="{{ editor.key }}" data-square="{{ editor.square|yesno:'true,false' }}" data-vector="{{ editor.vector|yesno:'true,false' }}">
+                <legend>{{ editor.label }}</legend>
+                <div class="la-dimensions"><label for="{{ editor.rows_field.id_for_label }}">{% if editor.square %}Ordre{% elif editor.vector %}Coordonnées{% else %}Lignes{% endif %}</label>{{ editor.rows_field }}{{ editor.rows_field.errors }}
+                {% if not editor.square and not editor.vector %}<span aria-hidden="true">×</span><label for="{{ editor.cols_field.id_for_label }}">Colonnes</label>{% endif %}{{ editor.cols_field }}{{ editor.cols_field.errors }}</div>
+                <div class="la-grid-scroll"><div class="la-matrix-grid" style="grid-template-columns:repeat({{ editor.cols }}, minmax(70px, 1fr))" data-columns="{{ editor.cols }}">{% for cell in editor.cells %}<div class="la-cell-wrap">{{ cell }}{{ cell.errors }}</div>{% endfor %}</div></div>
+            </fieldset>
+        {% endfor %}
+        </div>
+        <div class="la-form-actions"><button class="la-button la-button-secondary" type="submit" name="action" value="resize" formnovalidate>Appliquer les dimensions</button><button class="la-button" type="submit" name="action" value="calculate">Calculer et expliquer <span aria-hidden="true">→</span></button></div>
+    </form>
+    <p id="la-calculator-status" class="la-status" role="status" aria-live="polite"></p>
+    <div id="la-calculator-result" aria-live="polite">{% if result %}{% include 'linear_algebra/_result.html' %}{% endif %}</div>
+</section>
+<section class="la-exercises" aria-labelledby="exercises-title"><div class="la-section-heading"><div><p class="la-eyebrow">Vérifier sa compréhension</p><h2 id="exercises-title">Exercices d’application</h2></div><span class="la-badge">Correction immédiate</span></div>
+<div class="la-exercise-grid">{% for exercise in exercises %}<article class="la-panel"><p class="la-eyebrow">Exercice {{ forloop.counter }}</p><h3>{{ exercise.question }}</h3><form method="post" action="#exercice-{{ exercise.id }}" class="la-exercise-form" data-api="{% url 'linear_algebra:exercise' topic_slug %}" id="exercice-{{ exercise.id }}">{% csrf_token %}<input type="hidden" name="action" value="exercise"><input type="hidden" name="exercise_id" value="{{ exercise.id }}"><label for="{{ exercise.form.answer.id_for_label }}">{{ exercise.form.answer.label }}</label>{{ exercise.form.answer }}{{ exercise.form.answer.errors }}<div class="la-form-actions"><button class="la-button" type="submit">Vérifier ma réponse</button><button class="la-chip la-load-exercise" type="button" data-exercise="{{ exercise.id }}" hidden>Charger dans le calculateur</button></div></form><div class="la-exercise-feedback" role="status" aria-live="polite">{% if exercise.feedback %}{% include 'linear_algebra/_feedback.html' with feedback=exercise.feedback %}{% endif %}</div></article>{% endfor %}</div>
+</section>
+<nav class="la-pagination" aria-label="Continuer le chapitre">{% if previous_topic %}<a href="{% url 'linear_algebra:lesson' previous_topic.slug %}"><small>← Partie précédente</small>{{ previous_topic.short }}</a>{% else %}<a href="{% url 'linear_algebra:index' %}"><small>← Retour</small>Le parcours du chapitre</a>{% endif %}{% if next_topic %}<a href="{% url 'linear_algebra:lesson' next_topic.slug %}"><small>Partie suivante →</small>{{ next_topic.short }}</a>{% else %}<a href="{% url 'linear_algebra:index' %}"><small>Parcours terminé →</small>Revoir les notions</a>{% endif %}</nav>
+{{ presets|json_script:'la-presets' }}{{ exercise_payloads|json_script:'la-exercise-payloads' }}
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'linear_algebra/lesson.js' %}" defer></script>{% endblock %}

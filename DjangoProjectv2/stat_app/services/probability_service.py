@@ -203,10 +203,10 @@ def calculate_conditional_probabilities(p_b=0.01, p_a_given_b=0.95, p_a_given_no
             'explanation': "Le théorème des probabilités totales permet de calculer la probabilité globale de A en sommant les contributions de toutes les branches disjointes."
         },
         'tree_branches': [
-            {'path': 'B puis A', 'expr': r'P(B \cap A)', 'calc': f"{p_b:.4f} \\times {p_a_given_b:.3f}", 'val': f"{p_a_inter_b:.5f}"},
-            {'path': 'B puis A\'', 'expr': r'P(B \cap A\')', 'calc': f"{p_b:.4f} \\times {p_not_a_given_b:.3f}", 'val': f"{p_not_a_inter_b:.5f}"},
-            {'path': 'B\' puis A', 'expr': r'P(B\' \cap A)', 'calc': f"{p_not_b:.4f} \\times {p_a_given_not_b:.3f}", 'val': f"{p_a_inter_not_b:.5f}"},
-            {'path': 'B\' puis A\'', 'expr': r'P(B\' \cap A\')', 'calc': f"{p_not_b:.4f} \\times {p_not_a_given_not_b:.3f}", 'val': f"{p_not_a_inter_not_b:.5f}"},
+            {'path': 'B puis A', 'expr': r"P(B \cap A)", 'calc': f"{p_b:.4f} \\times {p_a_given_b:.3f}", 'val': f"{p_a_inter_b:.5f}"},
+            {'path': 'B puis A\'', 'expr': r"P(B \cap A')", 'calc': f"{p_b:.4f} \\times {p_not_a_given_b:.3f}", 'val': f"{p_not_a_inter_b:.5f}"},
+            {'path': 'B\' puis A', 'expr': r"P(B' \cap A)", 'calc': f"{p_not_b:.4f} \\times {p_a_given_not_b:.3f}", 'val': f"{p_a_inter_not_b:.5f}"},
+            {'path': 'B\' puis A\'', 'expr': r"P(B' \cap A')", 'calc': f"{p_not_b:.4f} \\times {p_not_a_given_not_b:.3f}", 'val': f"{p_not_a_inter_not_b:.5f}"},
         ],
         'venn_regions': [
             {'code': 'A', 'title': 'Événement A', 'desc': 'Tout l\'ensemble A (composé de A ∩ B et A ∩ B\')'},

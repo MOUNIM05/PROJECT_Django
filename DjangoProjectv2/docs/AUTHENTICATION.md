@@ -18,14 +18,14 @@ Ouvrir http://127.0.0.1:8000/login/. Le superutilisateur accède à `/admin-dash
 
 ## Rôles
 
-- **ADMINISTRATEUR** : groupe Django initialisé par migration. Il reçoit les onze permissions pédagogiques et `view_admin_dashboard`, `manage_students`, `manage_permissions`, `manage_platform`.
-- **ÉTUDIANT** : groupe identifiant le rôle, sans permissions de groupe. Les huit accès aux modules sont attribués directement lors de la création ou inscription. Import, export et téléchargement PNG sont désactivés initialement, puis activables par étudiant.
+- **ADMINISTRATEUR** : groupe Django initialisé par migration. Il reçoit les douze permissions pédagogiques et `view_admin_dashboard`, `manage_students`, `manage_permissions`, `manage_platform`.
+- **ÉTUDIANT** : groupe identifiant le rôle, sans permissions de groupe. Les neuf accès aux modules sont attribués directement lors de la création ou inscription. Import, export et téléchargement PNG sont désactivés initialement, puis activables par étudiant.
 - Un superutilisateur est toujours administrateur. Pour déléguer l'administration, il peut ajouter un utilisateur au groupe ADMINISTRATEUR depuis `/admin/`. Le drapeau `is_staff` seul ne donne pas accès à l'administration personnalisée.
 - Les formulaires étudiants ne permettent pas d'attribuer un rôle administrateur, une permission de gestion des comptes ou un drapeau privilégié.
 
 Les permissions Django sont additives. Les droits étudiants sont individuels pour permettre leur retrait sans modifier les autres comptes. Si un superutilisateur ajoute des permissions à un autre groupe partagé, l'interface signale les droits hérités qui ne peuvent pas être retirés individuellement. La correction du groupe relève alors du superutilisateur dans `/admin/`.
 
-## Les onze permissions
+## Les douze permissions
 
 Les cases de `/admin-dashboard/students/<id>/permissions/` contrôlent les permissions suivantes :
 
@@ -39,11 +39,16 @@ Les cases de `/admin-dashboard/students/<id>/permissions/` contrôlent les permi
 | `accounts.access_discrete` | Probabilité discrète |
 | `accounts.access_conditional` | Probabilité conditionnelle |
 | `accounts.access_distributions` | Lois de probabilité |
+| `accounts.access_linear_algebra` | Chapitre 3 : leçons, calculs et exercices d’algèbre linéaire |
 | `accounts.import_data` | Prévisualisation et import Excel/CSV |
 | `accounts.export_data` | Export Excel |
 | `accounts.download_charts` | Téléchargement PNG, exige aussi Visualisations |
 
 Les contrôles sont exécutés à chaque requête, avant les calculs et opérations sur les données. Les pages privées anonymes redirigent vers la connexion ; les API renvoient du JSON avec HTTP 401 pour une session anonyme ou 403 pour un accès refusé. Les retraits de permissions et désactivations s'appliquent dès la prochaine requête, même dans une session déjà ouverte.
+
+La migration `0003_linear_algebra_access` attribue le nouveau droit au groupe
+ADMINISTRATEUR. Les droits des étudiants déjà présents restent individuels :
+l’administrateur peut cocher « Algèbre linéaire · Chapitre 3 » dans leurs permissions.
 
 La désactivation révoque les sessions du compte. Une réactivation nécessite donc une nouvelle connexion et ne restaure pas un ancien cookie de connexion.
 

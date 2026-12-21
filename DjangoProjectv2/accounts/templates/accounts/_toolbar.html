@@ -1,8 +1,8 @@
-<div class="flex flex-wrap items-center justify-end gap-2 text-xs">
+<div class="flex flex-wrap items-center md:justify-end gap-2 text-xs">
     {% if can_manage_data or perms.accounts.import_data %}<button onclick="openDataModal()" class="px-3 py-2 rounded-lg bg-brand-50 text-brand-700 font-semibold">Mes données</button>{% endif %}
     {% if perms.accounts.export_data %}<a href="{% url 'stat_app:export_excel' %}" class="px-3 py-2 rounded-lg bg-emerald-50 text-emerald-700 font-semibold">Export Excel</a>{% endif %}
     {% if user.is_authenticated %}
-    <a href="{% url 'accounts:profile' %}" class="px-2 text-slate-600"><strong>{{ user.get_full_name|default:user.username }}</strong><span class="block text-slate-400">{% if is_administrator %}Administrateur{% else %}Étudiant{% endif %}</span></a>
+    <a href="{% url 'accounts:profile' %}" class="hidden md:block px-2 text-slate-600 break-all"><strong>{{ user.get_full_name|default:user.username }}</strong><span class="block text-slate-400">{% if is_administrator %}Administrateur{% else %}Étudiant{% endif %}</span></a>
     <form method="post" action="{% url 'accounts:logout' %}">{% csrf_token %}<button class="px-3 py-2 border border-slate-200 rounded-lg hover:bg-slate-50">Déconnexion</button></form>
     {% endif %}
 </div>

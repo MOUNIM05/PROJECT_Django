@@ -1,0 +1,23 @@
+{% extends 'linear_algebra/base.html' %}
+{% block title %}Algèbre linéaire{% endblock %}
+{% block page_title %}Algèbre linéaire{% endblock %}
+{% block content %}
+<section class="la-hero">
+    <p class="la-eyebrow">Fondements mathématiques de l’IA · Chapitre 3</p>
+    <h1>Des équations aux<br>transformations du plan.</h1>
+    <p>Explorez les matrices et les vecteurs avec des exemples corrigés, des calculs exacts et des représentations géométriques.</p>
+    <a class="la-button la-button-light" href="{% url 'linear_algebra:lesson' 'gauss' %}">Commencer par la méthode de Gauss <span aria-hidden="true">→</span></a>
+    <div class="la-hero-facts"><span>7 parties</span><span>14 exercices corrigés</span><span>Calculs pas à pas</span></div>
+</section>
+<div class="la-section-heading"><h2>Le parcours du chapitre</h2><p>Suivez l’ordre proposé ou choisissez une notion.</p></div>
+<div class="la-topic-cards">
+{% for topic in topics %}
+    <a class="la-topic-card" href="{% url 'linear_algebra:lesson' topic.slug %}">
+        <span class="la-topic-number">0{{ topic.number }}</span>
+        <h3>{{ topic.short }}</h3><p>{{ topic.description }}</p>
+        <span class="la-card-link">Ouvrir la leçon <span aria-hidden="true">↗</span></span>
+    </a>
+{% endfor %}
+</div>
+<aside class="la-panel la-intro-note"><h2>Une formule, un calcul, une vérification.</h2><p>Chaque leçon relie les définitions à une application en IA. Les calculateurs acceptent les entiers, les décimaux français, les fractions, les racines et les nombres complexes. Les graphiques présentent les transformations réelles en dimension 2.</p></aside>
+{% endblock %}

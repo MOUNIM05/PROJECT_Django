@@ -162,7 +162,7 @@ def render_histogram(data, bins='auto', show_kde=True, show_stats=True, theme='i
             f"**Étendue globale** : Les données s'étendent de {np.min(arr):.2f} à {np.max(arr):.2f} (amplitude = {np.ptp(arr):.2f}).",
             f"**Classe modale** : L'intervalle le plus fréquent est {modal_interval} avec {int(counts[modal_bin_idx])} observations (soit {counts[modal_bin_idx]/n*100:.1f} % du total).",
             f"**Symétrie & Tendance** : {skew_text}",
-            f"**Repères clés** : Le centre de gravité se situe à x̄ = {mean_val:.2f}, et 50 % des observations sont inférieures ou égales à Me = {median_val:.2f}."
+            f"**Repères clés** : Le centre de gravité se situe à x̄ = {mean_val:.2f}, et au moins 50 % des observations sont inférieures ou égales à Me = {median_val:.2f}."
         ]
     }
 
@@ -248,7 +248,7 @@ def render_boxplot(data, orientation='horizontal', show_points=True, theme='indi
     interpretation = {
         'title': "Interprétation du Boxplot",
         'points': [
-            f"**Médiane (Q2)** : La valeur centrale est {med:.2f}. Exactement la moitié des données sont en dessous et la moitié au-dessus.",
+            f"**Médiane (Q2)** : La valeur centrale est {med:.2f}. Au moins la moitié des données lui sont inférieures ou égales et au moins la moitié lui sont supérieures ou égales.",
             f"**Cœur de la distribution (IQR = {iqr:.2f})** : Les 50 % des observations centrales sont comprises entre Q1 ({q1:.2f}) et Q3 ({q3:.2f}).",
             f"**Dispersion des moustaches** : Les moustaches s'étendent de {np.min(arr[arr >= low_whisker]):.2f} à {np.max(arr[arr <= high_whisker]):.2f}.",
             outlier_desc
@@ -273,7 +273,7 @@ def render_scatterplot(data, mode='index', show_trend=True, show_sigma=True, the
     mean_val = float(np.mean(arr))
     std_val = float(np.std(arr, ddof=1)) if n > 1 else 0.0
 
-    if mode == 'lag' and n > 2:
+    if mode == 'lag':
         x_vals = arr[:-1]
         y_vals = arr[1:]
         x_label = "Observation précédente x_t"
@@ -296,13 +296,14 @@ def render_scatterplot(data, mode='index', show_trend=True, show_sigma=True, the
     ax.scatter(x_vals, y_vals, color=t['primary'], s=60, edgecolor=t['edge'], linewidth=1.2, zorder=5, label='Observations')
 
     # Trend line (linear regression)
-    r_val = 0.0
+    r_val = None
     slope = 0.0
-    if show_trend and len(x_vals) > 1 and np.ptp(x_vals) > 0:
-        slope, intercept, r_val, p_val, std_err = stats.linregress(x_vals, y_vals)
-        trend_y = slope * x_vals + intercept
-        ax.plot(x_vals, trend_y, color='#ef4444', linewidth=2.0, linestyle='--',
-                label=f'Régression linéaire (pente = {slope:.3f}, r = {r_val:.2f})', zorder=6)
+    if len(x_vals) > 1 and np.ptp(x_vals) > 0 and np.ptp(y_vals) > 0:
+        slope, intercept, r_val, _, _ = stats.linregress(x_vals, y_vals)
+        if show_trend:
+            trend_y = slope * x_vals + intercept
+            ax.plot(x_vals, trend_y, color='#ef4444', linewidth=2.0, linestyle='--',
+                    label=f'Régression linéaire (pente = {slope:.3f}, r = {r_val:.2f})', zorder=6)
 
     # Sigma band for index mode
     if show_sigma and mode == 'index':
@@ -318,13 +319,13 @@ def render_scatterplot(data, mode='index', show_trend=True, show_sigma=True, the
     b64, raw_bytes = fig_to_base64_and_bytes(fig)
 
     if mode == 'lag':
-        corr_val = np.corrcoef(x_vals, y_vals)[0, 1] if len(x_vals) > 1 else 0.0
+        correlation = (
+            f"r = {r_val:.3f}" if r_val is not None
+            else "corrélation non définie, faute de variation ou de paires suffisantes"
+        )
         points = [
-            f"**Lag-plot d'ordre 1** : Compare chaque valeur $x_t$ à sa valeur suivante $x_{{t+1}}$ (coefficient r = {corr_val:.3f}).",
-            "**Diagnostic d'indépendance** : " + (
-                "Les points montrent une dépendance séquentielle significative (autocorrélation)." if abs(corr_val) > 0.4 else
-                "Les points sont dispersés sans alignement strict, confirmant l'indépendance des tirages consécutifs."
-            ),
+            f"**Décalage d’un rang** : chaque point relie $x_t$ à $x_{{t+1}}$ ({correlation}).",
+            "Un coefficient proche de zéro ne suffit pas à établir l’indépendance des observations.",
         ]
     else:
         in_1sigma = np.sum((arr >= mean_val - std_val) & (arr <= mean_val + std_val))
@@ -557,7 +558,7 @@ def render_kde(data, bandwidth='standard', show_rug=True, compare_normal=True, f
     interpretation = {
         'title': "Interprétation de la Densité (KDE)",
         'points': [
-            f"**Forme de la densité** : Asymétrie (skewness) = {skew_val:.2f} &bull; Aplatissement (kurtosis) = {kurt_val:.2f}.",
+            f"**Forme de la densité** : Asymétrie (skewness) = {skew_val:.2f} • Aplatissement (kurtosis) = {kurt_val:.2f}.",
             "**Comparaison à la gaussienne** : " + (
                 "La distribution empirique colle remarquablement bien à la cloche normale théorique." if abs(skew_val) < 0.3 and abs(kurt_val) < 0.8 else
                 "La courbe s'écarte de la loi normale théorique (forme asymétrique ou queues plus lourdes)."
@@ -593,7 +594,7 @@ def render_heatmap(data, multi_columns_dict=None, lags=4, cmap='coolwarm', annot
             lag_dict[f'Lag_{lag_i} (x_{{t-{lag_i}}})'] = arr[k_lags - lag_i:-lag_i]
 
         df_lags = pd.DataFrame(lag_dict)
-        corr_matrix = df_lags.corr().fillna(0.0)
+        corr_matrix = df_lags.corr()
         title_suffix = f"d'Autocorrélation temporelle (retards de 1 à {k_lags})"
 
     # Heatmap rendering
@@ -611,14 +612,13 @@ def render_heatmap(data, multi_columns_dict=None, lags=4, cmap='coolwarm', annot
     b64, raw_bytes = fig_to_base64_and_bytes(fig)
 
     # Calculate lag-1 correlation interpretation
-    if 'Lag_1 (x_{t-1})' in corr_matrix.columns:
+    if {'x_t', 'Lag_1 (x_{t-1})'}.issubset(corr_matrix.columns):
         r1 = corr_matrix.loc['x_t', 'Lag_1 (x_{t-1})']
-        auto_text = (
-            f"Forte dépendance séquentielle positive ($r_1 = {r1:.2f}$) : chaque valeur tend à rester proche de la précédente."
-            if r1 > 0.5 else
-            (f"Dépendance séquentielle négative ($r_1 = {r1:.2f}$) : alternance de valeurs hautes et basses."
-             if r1 < -0.5 else f"Faible autocorrélation ($r_1 = {r1:.2f}$) : les observations successives sont indépendantes.")
-        )
+        if pd.isna(r1):
+            auto_text = "Autocorrélation non définie au premier retard car au moins une série est constante."
+        else:
+            auto_text = (f"Au premier retard, $r_1 = {r1:.2f}$. "
+                         "Une corrélation faible ne prouve pas l’indépendance.")
     else:
         auto_text = "La matrice mesure la corrélation deux à deux entre les colonnes du tableau."
 
@@ -627,7 +627,7 @@ def render_heatmap(data, multi_columns_dict=None, lags=4, cmap='coolwarm', annot
         'points': [
             "**Échelle de Pearson** : r = +1 indique une relation linéaire positive parfaite, r = -1 une relation négative parfaite, et r = 0 une absence de corrélation linéaire.",
             f"**Diagnostic** : {auto_text}",
-            "**Règle de lecture** : La diagonale vaut toujours 1.0 (corrélation d'une variable avec elle-même)."
+            "**Règle de lecture** : La diagonale vaut 1 pour les séries non constantes. Une case vide indique une corrélation non définie."
         ]
     }
 
@@ -665,6 +665,13 @@ def get_visualization(chart_id, data, options=None, multi_columns=None):
             'icon': meta['icon'],
             'meta': meta,
             'error': f"Données insuffisantes pour générer ce graphique : {len(data) if data else 0} observation(s) disponible(s), au moins {min_obs} requises."
+        }
+
+    if chart_id == 'kde' and np.ptp(data) == 0:
+        return {
+            'success': False, 'chart_id': chart_id, 'title': meta['title'],
+            'icon': meta['icon'], 'meta': meta,
+            'error': "La série est constante. L’estimation de densité nécessite des valeurs distinctes."
         }
 
     try:

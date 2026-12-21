@@ -1,4 +1,4 @@
-# StatLab — Plateforme pédagogique de statistiques et probabilités
+# StatLab — Statistiques, probabilités et algèbre linéaire
 
 **StatLab** est une application web en français développée avec **Python et Django**.
 Elle permet d'explorer une série numérique, d'en calculer les indicateurs statistiques
@@ -10,9 +10,9 @@ Statistiques et probabilité » du Pr. CHADI**. Il transforme les notions du cou
 outils que l'étudiant peut manipuler : modifier les données, changer les paramètres
 et observer les effets sur les résultats.
 
-**Périmètre : 8 modules pédagogiques, 7 types de graphiques, 8 lois de probabilité
-et une gestion des comptes avec permissions.** La dernière vérification documentée
-compte **56 tests réussis**.
+**Périmètre : 9 modules pédagogiques, dont un chapitre d’algèbre linéaire en 7 parties,
+7 types de graphiques statistiques, 8 lois de probabilité et une gestion des comptes
+avec permissions.** La dernière vérification documentée compte **100 tests réussis**.
 
 ## Sommaire
 
@@ -41,11 +41,13 @@ Les objectifs sont de :
 - comparer les représentations graphiques d'un même jeu de données ;
 - appliquer le dénombrement, les probabilités discrètes et le théorème de Bayes ;
 - explorer les principales lois de probabilité en faisant varier leurs paramètres ;
+- résoudre des systèmes linéaires et manipuler matrices, vecteurs, déterminants,
+  inverses et valeurs propres avec des calculs exacts ;
 - organiser l'accès aux modules dans un espace étudiant et un espace administrateur.
 
 ## Fonctionnalités
 
-### Les huit modules pédagogiques
+### Les neuf modules pédagogiques
 
 | Module | Ce que l'utilisateur peut faire |
 | --- | --- |
@@ -57,6 +59,11 @@ Les objectifs sont de :
 | **Probabilité discrète** | Modifier la composition d'une urne et comparer les probabilités de tirage avec et sans remise. |
 | **Probabilité conditionnelle** | Manipuler les paramètres d'un exemple de dépistage, appliquer Bayes et lire un arbre pondéré et des diagrammes de Venn. |
 | **Lois de probabilité** | Choisir une loi, modifier ses paramètres et consulter ses probabilités, son espérance, sa variance et son graphique. |
+| **Algèbre linéaire — Chapitre 3** | Parcourir sept leçons avec calculateurs exacts, étapes, visualisations en dimension 2 et quatorze exercices corrigés. |
+
+Le [guide d’algèbre linéaire](DjangoProjectv2/docs/LINEAR_ALGEBRA.md) détaille Gauss,
+les produits matrice-vecteur et matrice-matrice, le produit scalaire, le déterminant,
+l’inverse et les valeurs et vecteurs propres. L’accès commence à `/algebre-lineaire/`.
 
 ### Données, import et export
 
@@ -101,9 +108,9 @@ les paramètres, l'espérance, la variance et l'écart-type.
 | **Administrateur** | Gérer les comptes étudiants, activer ou désactiver un compte, régler ses permissions et ouvrir ou fermer les inscriptions. Le superutilisateur créé à l'installation peut accéder à tous les modules. |
 | **Étudiant** | Utiliser les modules autorisés, modifier son profil et son mot de passe et travailler sur sa propre série en session. |
 
-Les accès étudiants reposent sur **onze permissions** : huit pour les modules,
+Les accès étudiants reposent sur **douze permissions** : neuf pour les modules,
 une pour l'import, une pour l'export Excel et une pour le téléchargement PNG.
-À sa création, un étudiant reçoit les huit accès pédagogiques ; les trois actions
+À sa création, un étudiant reçoit les neuf accès pédagogiques ; les trois actions
 d'import/export/téléchargement doivent être autorisées par l'administrateur.
 
 Les contrôles sont appliqués côté serveur, y compris lorsque l'utilisateur saisit
@@ -121,6 +128,7 @@ La [documentation des comptes](DjangoProjectv2/docs/AUTHENTICATION.md) détaille
 | **Django 5.2** | Routes, vues, templates, formulaires, authentification et permissions. |
 | **SQLite** | Stockage des comptes, des rôles, des paramètres et des sessions serveur. |
 | **NumPy et SciPy** | Calculs numériques, indicateurs statistiques et lois de probabilité. |
+| **SymPy** | Fractions et racines exactes, calcul matriciel et étapes d’algèbre linéaire. |
 | **Pandas** | Lecture des tableaux et extraction des colonnes numériques. |
 | **OpenPyXL et xlrd** | Traitement des fichiers Excel ; OpenPyXL sert aussi à créer les exports `.xlsx`. |
 | **Matplotlib et Seaborn** | Production des graphiques côté serveur. |
@@ -135,10 +143,15 @@ Les dépendances et leurs versions compatibles sont définies dans
 ### Prérequis
 
 - **Python 3.10 ou supérieur** ; la configuration vérifiée utilise Python 3.10.11 et Django 5.2.18.
-- **Git**, pour récupérer le dépôt.
-- Une connexion Internet pour installer les dépendances et charger les styles et formules depuis les CDN.
+- Une connexion Internet pour télécharger les dépendances Python lors de l’installation.
+  Les styles, scripts et polices mathématiques sont fournis avec les sources.
 
 ### 1. Récupérer le projet
+
+**Depuis l’archive de remise**, extraire le ZIP, puis ouvrir un terminal dans
+`StatLab/DjangoProjectv2` et passer directement à l’étape 2.
+
+**Depuis Git**, pour travailler sur la version publiée sur GitHub, utiliser ces commandes.
 
 ```bash
 git clone --depth 1 https://github.com/MOUNIM05/PROJECT_Django.git
@@ -186,10 +199,12 @@ de `.venv` est nécessaire. Arrêter le serveur avec `Ctrl+C`.
 1. **Se connecter** avec le compte administrateur et ouvrir le tableau de bord pédagogique.
 2. **Charger « Exemple du cours »** pour retrouver la série `12, 15, 18, 20, 15, 25, 30`.
 3. **Consulter les tendances centrales et la variabilité** ; comparer la moyenne à la médiane et la variance d'échantillon à celle de population.
-4. **Changer de jeu de données** avec l'exemple contenant une valeur extrême, puis observer son effet sur les indicateurs et les graphiques.
+4. Cliquer sur une valeur individuelle pour la modifier, puis **changer de jeu de données** avec l'exemple contenant une valeur extrême, puis observer son effet sur les indicateurs et les graphiques.
 5. **Importer un fichier d'exemple**, choisir une colonne numérique et exporter le rapport Excel ou un graphique PNG.
 6. **Explorer les probabilités** : modifier l'urne, les paramètres de Bayes, puis ceux d'une loi binomiale ou normale.
 7. **Présenter la gestion des droits** : créer un étudiant dans `/admin-dashboard/students/create/`, modifier ses permissions et vérifier son accès aux modules depuis sa propre connexion.
+8. **Ouvrir Algèbre linéaire**, comparer les trois types de systèmes dans Gauss,
+   essayer une rotation, inverser une matrice puis vérifier un exercice et ses étapes.
 
 Deux fichiers sont fournis pour la démonstration :
 
@@ -284,6 +299,7 @@ PROJECT_Django/
     ├── .env.example                  Variables de configuration disponibles
     ├── config/                       Paramètres et routes principales
     ├── accounts/                     Comptes, rôles, formulaires et permissions
+    ├── linear_algebra/               Chapitre 3 : leçons, calculs exacts et exercices
     ├── stat_app/
     │   ├── views.py                  Préparation des pages et actions sur les données
     │   ├── urls.py                   Routes des modules pédagogiques
@@ -313,12 +329,14 @@ Depuis `DjangoProjectv2`, sous Windows :
 
 Sous Linux/macOS, remplacer `.\.venv\Scripts\python.exe` par `.venv/bin/python`.
 
-La vérification documentée du **21 décembre 2026** compte **56 tests réussis** :
+La vérification documentée du **21 décembre 2026** compte **100 tests réussis** :
 
 - **36 tests dans `accounts/tests.py`** : connexion, rôles, permissions, profils,
   mots de passe, sessions, accès aux modules et opérations d'import/export ;
-- **20 tests dans `stat_app/tests.py`** : saisie des données, CSV français,
+- **28 tests dans `stat_app/tests.py`** : saisie des données, CSV français,
   calculs de référence, cas limites, champs numériques et rendu des huit lois.
+- **36 tests dans `linear_algebra/tests.py`** : calculs exacts, dimensions,
+  singularités, espaces propres, formulaires, API, exercices, permissions et CSRF.
 
 Les tests utilisent une **base temporaire**, sans remplacer les comptes et données
 de l'installation locale. Le [rapport détaillé](DjangoProjectv2/docs/VERIFICATION.md)
@@ -345,8 +363,9 @@ SMTP configuré. Sans cette configuration, l'interface indique que la fonction
 est indisponible. L'installation et l'utilisation des modules ne nécessitent
 pas de configuration email.
 
-**Affichage et exécution.** Tailwind CSS et KaTeX sont chargés depuis des CDN :
-une connexion Internet est nécessaire au rendu complet des styles et des formules.
+**Affichage et exécution.** Django sert localement Tailwind CSS, KaTeX et les polices.
+Une fois les dépendances Python installées, les modules fonctionnent sans Internet.
+Le navigateur doit autoriser JavaScript pour la mise en forme des formules et les actions interactives.
 Le dépôt GitHub fournit les sources ; les commandes d'installation démarrent
 l'application en local. Le serveur `runserver` est destiné au développement
 et à la démonstration.
@@ -356,5 +375,6 @@ et à la démonstration.
 - [Guide rapide depuis le dossier de l'application](DjangoProjectv2/README.md).
 - [Authentification, permissions, sessions et configuration email](DjangoProjectv2/docs/AUTHENTICATION.md).
 - [Rapport de vérification avant remise](DjangoProjectv2/docs/VERIFICATION.md).
+- [Guide du chapitre d’algèbre linéaire](DjangoProjectv2/docs/LINEAR_ALGEBRA.md).
 - [Contenu de référence du cours](DjangoProjectv2/course_content.txt).
 - [Code source de l'application](DjangoProjectv2/).

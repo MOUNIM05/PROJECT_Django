@@ -8,7 +8,7 @@
 <div class="my-3 border-t border-slate-100"></div>
 {% endif %}
 {% for link in module_links %}
-<a href="{% url link.url %}" class="account-nav {% if request.resolver_match.view_name == link.url %}bg-brand-50 text-brand-700 font-semibold{% endif %}">{{ link.label }}</a>
+<a href="{% url link.url %}" class="account-nav {% if request.resolver_match.view_name == link.url or link.code == 'access_linear_algebra' and active_category == 'linear_algebra' %}bg-brand-50 text-brand-700 font-semibold{% endif %}">{{ link.label }}</a>
 {% empty %}<p class="px-3 py-2 text-xs text-slate-500">Aucun module attribué. Contactez votre administrateur.</p>{% endfor %}
 <div class="my-3 border-t border-slate-100"></div>
 <a href="{% url 'accounts:profile' %}" class="account-nav">Mon profil</a>

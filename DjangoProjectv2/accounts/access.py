@@ -18,6 +18,7 @@ MODULES = (
     ('access_discrete', 'Probabilité discrète', 'stat_app:discrete'),
     ('access_conditional', 'Probabilité conditionnelle', 'stat_app:conditional'),
     ('access_distributions', 'Lois de probabilité', 'stat_app:distributions'),
+    ('access_linear_algebra', 'Algèbre linéaire · Chapitre 3', 'linear_algebra:index'),
 )
 ACTIONS = (
     ('import_data', 'Importation Excel / CSV'),

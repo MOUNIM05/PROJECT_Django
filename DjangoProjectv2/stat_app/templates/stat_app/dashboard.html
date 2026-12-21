@@ -13,11 +13,11 @@
     <!-- 1. STATS BANNER / QUICK METRICS                                -->
     <!-- ============================================================== -->
     {% if dataset_count > 0 and ct and var %}
-    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
         <!-- Effectif n -->
         <div class="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs flex flex-col justify-between hover:border-brand-300 transition">
             <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Effectif total (n)</span>
-            <div class="mt-2 flex items-baseline justify-between">
+            <div class="mt-2 flex flex-wrap gap-x-2 items-baseline justify-between">
                 <span class="text-2xl font-black text-slate-900 font-mono">{{ dataset_count }}</span>
                 <span class="text-[11px] text-slate-400">observations</span>
             </div>
@@ -27,19 +27,21 @@
         <!-- Moyenne x̄ -->
         <div class="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs flex flex-col justify-between hover:border-brand-300 transition">
             <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Moyenne ($\bar{x}$)</span>
-            <div class="mt-2 flex items-baseline justify-between">
+            <div class="mt-2 flex flex-wrap gap-x-2 items-baseline justify-between">
                 <span class="text-2xl font-black text-brand-600 font-mono">{{ ct.mean.value_formatted }}</span>
                 <span class="text-[11px] text-brand-400">centre de gravité</span>
             </div>
+            {% if perms.accounts.access_central %}
             <a href="{% url 'stat_app:central' %}" class="text-[11px] text-brand-600 hover:underline mt-1">Voir formule & étapes &rarr;</a>
+            {% endif %}
         </div>
 
         <!-- Médiane Me -->
         <div class="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs flex flex-col justify-between hover:border-emerald-300 transition">
             <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Médiane ($Me$)</span>
-            <div class="mt-2 flex items-baseline justify-between">
+            <div class="mt-2 flex flex-wrap gap-x-2 items-baseline justify-between">
                 <span class="text-2xl font-black text-emerald-600 font-mono">{{ ct.median.value_formatted }}</span>
-                <span class="text-[11px] text-emerald-500">50% au-dessus/dessous</span>
+                <span class="text-[11px] text-emerald-600">50ᵉ centile</span>
             </div>
             <span class="text-[11px] text-slate-400 mt-1">Robuste aux outliers</span>
         </div>
@@ -47,17 +49,19 @@
         <!-- Écart-type s -->
         <div class="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs flex flex-col justify-between hover:border-indigo-300 transition">
             <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Écart-type ($s$)</span>
-            <div class="mt-2 flex items-baseline justify-between">
+            <div class="mt-2 flex flex-wrap gap-x-2 items-baseline justify-between">
                 <span class="text-2xl font-black text-indigo-600 font-mono">{{ var.std_dev.val_sample_formatted }}</span>
                 <span class="text-[11px] text-indigo-400">échantillon (n-1)</span>
             </div>
+            {% if perms.accounts.access_variability %}
             <a href="{% url 'stat_app:variability' %}" class="text-[11px] text-indigo-600 hover:underline mt-1">Voir dispersion &rarr;</a>
+            {% endif %}
         </div>
 
         <!-- Étendue E -->
         <div class="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs flex flex-col justify-between hover:border-amber-300 transition">
             <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Étendue ($E$)</span>
-            <div class="mt-2 flex items-baseline justify-between">
+            <div class="mt-2 flex flex-wrap gap-x-2 items-baseline justify-between">
                 <span class="text-2xl font-black text-amber-600 font-mono">{{ var.range.value_formatted }}</span>
                 <span class="text-[11px] text-amber-500">max - min</span>
             </div>
@@ -135,7 +139,10 @@
                 <div class="max-h-36 overflow-y-auto p-2 bg-slate-50/70 rounded-xl border border-slate-200/60 flex flex-wrap gap-1.5">
                     {% for val in dataset %}
                     <span class="inline-flex items-center gap-1 px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-mono text-slate-800 shadow-2xs group">
-                        <span>{{ val|floatformat:2 }}</span>
+                        <button type="button" class="hover:text-brand-700 hover:underline" title="Modifier"
+                                aria-label="Modifier la valeur {{ forloop.counter }} ({{ val }})"
+                                data-index="{{ forloop.counter0 }}" data-value="{{ val|unlocalize }}"
+                                onclick="editObservation(this)">{{ val|floatformat:2 }}</button>
                         <button onclick="deleteSingleValue({{ forloop.counter0 }})" title="Supprimer" class="text-slate-300 hover:text-rose-600 transition ml-0.5">
                             &times;
                         </button>
@@ -144,6 +151,14 @@
                     <span class="text-xs text-slate-400 italic">Aucune valeur. Saisissez des nombres ci-dessus.</span>
                     {% endfor %}
                 </div>
+                <form id="edit-observation" hidden class="mt-3 flex flex-wrap items-center gap-2 text-xs">
+                    {% csrf_token %}
+                    <input type="hidden" name="index">
+                    <label for="edit-value"></label>
+                    <input id="edit-value" name="value" required inputmode="decimal" class="w-28 p-2 rounded-lg border border-slate-300">
+                    <button class="rounded-lg bg-brand-600 text-white font-semibold px-3 py-2">Enregistrer</button>
+                    <button type="button" onclick="this.form.hidden = true" class="text-slate-600 p-2">Annuler</button>
+                </form>
             </div>
         </div>
 
@@ -166,7 +181,7 @@
                     </svg>
                     <p class="text-xs text-slate-700 font-semibold mb-0.5">Glissez un fichier ou sélectionnez-le</p>
                     <p class="text-[11px] text-slate-400 mb-2">Lecture automatique des colonnes numériques</p>
-                    <input type="file" id="pageExcelFileInput" accept=".xlsx,.xls,.csv" onchange="handlePageExcelSelect(this)" class="hidden">
+                    <input type="file" id="pageExcelFileInput" accept=".xlsx,.xls,.csv" class="hidden">
                     <button onclick="document.getElementById('pageExcelFileInput').click()" class="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl shadow-xs transition">
                         Choisir un fichier
                     </button>
@@ -174,18 +189,18 @@
 
                 <!-- Preview Area on Page -->
                 <div id="pageExcelPreview" class="hidden mt-3 space-y-3">
-                    <div class="p-3 bg-emerald-50/70 rounded-xl border border-emerald-100 flex items-center justify-between text-xs">
+                    <div class="p-3 bg-emerald-50/70 rounded-xl border border-emerald-100 flex flex-wrap gap-2 items-center justify-between break-all text-xs">
                         <div>
                             <span id="pageExcelFileName" class="font-bold text-slate-800">fichier.xlsx</span>
                             <span id="pageExcelRowCount" class="text-slate-500 ml-1"></span>
                         </div>
                         <div class="flex items-center gap-1.5">
                             <span class="font-medium text-slate-700">Colonne :</span>
-                            <select id="pageExcelColSelect" class="bg-white border border-slate-200 rounded-lg px-2 py-1 font-semibold text-slate-800 outline-none"></select>
+                            <select id="pageExcelColSelect" aria-label="Colonne à importer" class="max-w-40 bg-white border border-slate-200 rounded-lg px-2 py-1 font-semibold text-slate-800 outline-none"></select>
                         </div>
                     </div>
 
-                    <button onclick="confirmPageExcelImport()" class="w-full py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl shadow-xs transition">
+                    <button id="pageExcelConfirm" class="w-full py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl shadow-xs transition">
                         Valider et Charger cette colonne dans l'application
                     </button>
                 </div>
@@ -215,7 +230,9 @@
                     <h3 class="font-bold text-slate-900 text-sm">Visualisation : Distribution & Tendances Centrales</h3>
                     <p class="text-xs text-slate-500">Histogramme, courbe de densité KDE et repères verticaux</p>
                 </div>
+                {% if perms.accounts.access_central %}
                 <a href="{% url 'stat_app:central' %}" class="text-xs text-brand-600 hover:underline font-medium">Détails &rarr;</a>
+                {% endif %}
             </div>
             <div class="bg-slate-50 rounded-xl overflow-hidden flex items-center justify-center p-2 border border-slate-100">
                 <img src="{{ chart_ct }}" alt="Distribution et Tendances Centrales" class="max-w-full h-auto rounded-lg">
@@ -229,7 +246,9 @@
                     <h3 class="font-bold text-slate-900 text-sm">Visualisation : Boîte à Moustaches (Boxplot)</h3>
                     <p class="text-xs text-slate-500">Quartiles (Q1, Médiane, Q3), moustaches et détection des valeurs aberrantes</p>
                 </div>
+                {% if perms.accounts.access_variability %}
                 <a href="{% url 'stat_app:variability' %}" class="text-xs text-indigo-600 hover:underline font-medium">Détails &rarr;</a>
+                {% endif %}
             </div>
             <div class="bg-slate-50 rounded-xl overflow-hidden flex items-center justify-center p-2 border border-slate-100">
                 <img src="{{ chart_box }}" alt="Boxplot des données" class="max-w-full h-auto rounded-lg">
@@ -241,10 +260,12 @@
     <!-- ============================================================== -->
     <!-- 4. NAVIGATION VERS LES GRANDS MODULES DU COURS                 -->
     <!-- ============================================================== -->
+    {% if module_links|length > 1 %}
     <div class="pt-4">
-        <h3 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-4">Explorer les Modules Mathématiques & Graphiques</h3>
+        <h3 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-4">Explorer les modules</h3>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <!-- Visualisation des données -->
+            {% if perms.accounts.access_visualizations %}
             <a href="{% url 'stat_app:visualizations' %}" class="bg-gradient-to-br from-white to-brand-50/40 p-5 rounded-2xl border-2 border-brand-200/90 shadow-xs hover:shadow-md hover:border-brand-500 transition group flex flex-col justify-between">
                 <div>
                     <div class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center mb-3 group-hover:scale-105 transition shadow-xs">
@@ -252,14 +273,16 @@
                     </div>
                     <div class="flex items-center justify-between mb-1">
                         <h4 class="font-bold text-slate-900 text-sm group-hover:text-brand-600 transition">Visualisation des données</h4>
-                        <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-brand-100 text-brand-700">5 Graphiques</span>
+                        <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-brand-100 text-brand-700">7 graphiques</span>
                     </div>
-                    <p class="text-xs text-slate-500">Histogramme, Barres, Boxplot, Courbe de distribution KDE et Diagramme circulaire avec téléchargement PNG.</p>
+                    <p class="text-xs text-slate-500">Histogramme, boîte à moustaches, nuage de points, courbe, barres, densité et carte de corrélation.</p>
                 </div>
-                <span class="text-xs text-brand-600 font-semibold mt-4 flex items-center gap-1">Explorer les 5 visualisations &rarr;</span>
+                <span class="text-xs text-brand-600 font-semibold mt-4 flex items-center gap-1">Explorer les 7 visualisations &rarr;</span>
             </a>
+            {% endif %}
 
             <!-- Tendances centrales -->
+            {% if perms.accounts.access_central %}
             <a href="{% url 'stat_app:central' %}" class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-brand-400 transition group flex flex-col justify-between">
                 <div>
                     <div class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center mb-3 group-hover:scale-105 transition">
@@ -270,8 +293,10 @@
                 </div>
                 <span class="text-xs text-brand-600 font-semibold mt-4 flex items-center gap-1">Consulter les résultats &rarr;</span>
             </a>
+            {% endif %}
 
             <!-- Tendances de variabilité -->
+            {% if perms.accounts.access_variability %}
             <a href="{% url 'stat_app:variability' %}" class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-brand-400 transition group flex flex-col justify-between">
                 <div>
                     <div class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center mb-3 group-hover:scale-105 transition">
@@ -282,8 +307,10 @@
                 </div>
                 <span class="text-xs text-brand-600 font-semibold mt-4 flex items-center gap-1">Consulter la variabilité &rarr;</span>
             </a>
+            {% endif %}
 
             <!-- Analyse combinatoire -->
+            {% if perms.accounts.access_combinatorics %}
             <a href="{% url 'stat_app:combinatorics' %}" class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-brand-400 transition group flex flex-col justify-between">
                 <div>
                     <div class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center mb-3 group-hover:scale-105 transition">
@@ -294,8 +321,10 @@
                 </div>
                 <span class="text-xs text-brand-600 font-semibold mt-4 flex items-center gap-1">Calculer les dénombrements &rarr;</span>
             </a>
+            {% endif %}
 
             <!-- Probabilité discrète -->
+            {% if perms.accounts.access_discrete %}
             <a href="{% url 'stat_app:discrete' %}" class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-brand-400 transition group flex flex-col justify-between">
                 <div>
                     <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center mb-3 group-hover:scale-105 transition">
@@ -306,8 +335,10 @@
                 </div>
                 <span class="text-xs text-brand-600 font-semibold mt-4 flex items-center gap-1">Simuler l'urne &rarr;</span>
             </a>
+            {% endif %}
 
             <!-- Probabilité conditionnelle -->
+            {% if perms.accounts.access_conditional %}
             <a href="{% url 'stat_app:conditional' %}" class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-brand-400 transition group flex flex-col justify-between">
                 <div>
                     <div class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center mb-3 group-hover:scale-105 transition">
@@ -318,8 +349,10 @@
                 </div>
                 <span class="text-xs text-brand-600 font-semibold mt-4 flex items-center gap-1">Calculer Bayes & Venn &rarr;</span>
             </a>
+            {% endif %}
 
             <!-- Lois de probabilité -->
+            {% if perms.accounts.access_distributions %}
             <a href="{% url 'stat_app:distributions' %}" class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-brand-400 transition group flex flex-col justify-between">
                 <div>
                     <div class="w-8 h-8 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center mb-3 group-hover:scale-105 transition">
@@ -330,14 +363,53 @@
                 </div>
                 <span class="text-xs text-brand-600 font-semibold mt-4 flex items-center gap-1">Explorer les lois &rarr;</span>
             </a>
+            {% endif %}
+            {% if perms.accounts.access_linear_algebra %}
+            <a href="{% url 'linear_algebra:index' %}" class="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs hover:shadow-md hover:border-brand-400 transition group flex flex-col justify-between">
+                <div>
+                    <div class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center mb-3 font-bold text-sm">8</div>
+                    <h4 class="font-bold text-slate-900 text-sm mb-1 group-hover:text-brand-600">Algèbre linéaire · Chapitre 3</h4>
+                    <p class="text-xs text-slate-500">Résoudre un système, manipuler des matrices et explorer les valeurs propres avec 14 exercices corrigés.</p>
+                </div>
+                <span class="text-xs text-brand-600 font-semibold mt-4">Découvrir les 7 leçons &rarr;</span>
+            </a>
+            {% endif %}
         </div>
     </div>
+    {% endif %}
 
 </div>
 {% endblock %}
 
 {% block extra_scripts %}
 <script>
+    const editForm = document.getElementById('edit-observation');
+    function editObservation(button) {
+        editForm.hidden = false;
+        editForm.elements.index.value = button.dataset.index;
+        editForm.querySelector('label').textContent = 'Valeur n° ' + (Number(button.dataset.index) + 1);
+        editForm.elements.value.value = button.dataset.value.replace('.', ',');
+        editForm.elements.value.focus();
+        editForm.elements.value.select();
+    }
+    editForm.addEventListener('submit', async event => {
+        event.preventDefault();
+        const save = editForm.querySelector('button');
+        save.disabled = true;
+        try {
+            const response = await fetch("{% url 'stat_app:api_edit' %}", {
+                method: 'POST', body: new FormData(editForm)
+            });
+            const data = await response.json();
+            if (data.success) window.location.reload();
+            else showToast(data.error, 'error');
+        } catch {
+            showToast('Modification impossible. Rechargez la page puis réessayez.', 'error');
+        } finally {
+            save.disabled = false;
+        }
+    });
+
     function submitPageManualData() {
         const text = document.getElementById('pageManualText').value;
         const formData = new FormData();
@@ -400,63 +472,5 @@
         });
     }
 
-    let pageSelectedExcel = null;
-
-    function handlePageExcelSelect(input) {
-        if (!input.files || input.files.length === 0) return;
-        pageSelectedExcel = input.files[0];
-
-        const formData = new FormData();
-        formData.append('file', pageSelectedExcel);
-        formData.append('csrfmiddlewaretoken', '{{ csrf_token }}');
-
-        fetch("{% url 'stat_app:api_excel_preview' %}", {
-            method: 'POST',
-            body: formData
-        })
-        .then(res => res.json())
-        .then(res => {
-            if (res.success) {
-                document.getElementById('pageExcelFileName').innerText = res.filename;
-                document.getElementById('pageExcelRowCount').innerText = `(${res.total_rows} lignes)`;
-
-                const select = document.getElementById('pageExcelColSelect');
-                select.innerHTML = '';
-                res.numeric_columns.forEach(c => {
-                    const opt = document.createElement('option');
-                    opt.value = c;
-                    opt.textContent = c;
-                    select.appendChild(opt);
-                });
-
-                document.getElementById('pageExcelPreview').classList.remove('hidden');
-            } else {
-                showToast(res.error, 'error');
-            }
-        });
-    }
-
-    function confirmPageExcelImport() {
-        if (!pageSelectedExcel) return;
-        const col = document.getElementById('pageExcelColSelect').value;
-        const formData = new FormData();
-        formData.append('file', pageSelectedExcel);
-        formData.append('column_name', col);
-        formData.append('csrfmiddlewaretoken', '{{ csrf_token }}');
-
-        fetch("{% url 'stat_app:api_excel_confirm' %}", {
-            method: 'POST',
-            body: formData
-        })
-        .then(res => res.json())
-        .then(res => {
-            if (res.success) {
-                showToast(res.message, 'success');
-                setTimeout(() => window.location.reload(), 400);
-            } else {
-                showToast(res.error, 'error');
-            }
-        });
-    }
 </script>
 {% endblock %}

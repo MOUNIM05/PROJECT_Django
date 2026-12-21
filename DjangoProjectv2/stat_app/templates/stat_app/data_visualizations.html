@@ -11,15 +11,15 @@
     <!-- 1. BANNIÈRE RÉSUMÉ DU JEU DE DONNÉES ACTIF                     -->
     <!-- ============================================================== -->
     <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs flex flex-wrap items-center justify-between gap-4">
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 min-w-0">
             <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center font-bold">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
                 </svg>
             </div>
-            <div>
-                <div class="flex items-center gap-2">
+            <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
                     <h3 class="text-xs font-bold text-slate-500 uppercase tracking-wider">Données réelles en cours d'analyse</h3>
                     <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-mono">
                         {{ dataset_count }} observations
@@ -51,15 +51,15 @@
     <!-- ============================================================== -->
     <div class="space-y-3">
         <div class="flex items-center justify-between">
-            <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider">Choisir une représentation graphique :</h3>
+            <h3 class="text-xs font-bold text-slate-500 uppercase tracking-wider">Choisir un graphique</h3>
             <a href="?chart=all" class="text-xs px-3 py-1.5 rounded-xl font-semibold transition flex items-center gap-1.5 {% if chart_id == 'all' %}bg-brand-600 text-white shadow-xs{% else %}bg-white border border-slate-200 text-slate-700 hover:bg-slate-50{% endif %}">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" /></svg>
-                <span>Vue d'ensemble (Les 7 graphiques)</span>
+                <span>Voir les 7 graphiques</span>
             </a>
         </div>
 
         <!-- Grille des 7 cartes de sélection -->
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-2.5">
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-2.5">
             {% for item in chart_catalog %}
             <a href="?chart={{ item.id }}"
                class="p-3 rounded-2xl border transition text-left flex flex-col justify-between group {% if chart_id == item.id %}bg-brand-50/80 border-brand-500 shadow-xs ring-2 ring-brand-500/20{% else %}bg-white border-slate-200/80 hover:border-brand-300 hover:bg-slate-50/60 shadow-2xs{% endif %}">
@@ -148,7 +148,7 @@
                 </div>
                 <ul class="space-y-1.5 pl-4 list-disc text-slate-700 leading-relaxed">
                     {% for pt in res.interpretation.points %}
-                    <li>{{ pt|safe }}</li>
+                    <li>{{ pt|cut:"**" }}</li>
                     {% endfor %}
                 </ul>
             </div>
@@ -453,7 +453,7 @@
             </div>
             <ul class="space-y-2 pl-4 list-disc text-slate-700 leading-relaxed text-xs">
                 {% for point in active_result.interpretation.points %}
-                <li>{{ point|safe }}</li>
+                <li>{{ point|cut:"**" }}</li>
                 {% endfor %}
             </ul>
         </div>

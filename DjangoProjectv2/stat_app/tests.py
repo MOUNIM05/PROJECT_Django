@@ -1,13 +1,16 @@
 import io
 import re
+from pathlib import Path
 from unittest.mock import patch
 
 import openpyxl
 from django.contrib.auth import get_user_model
+from django.contrib.auth.models import Permission
+from django.contrib.staticfiles import finders
 from django.core.files.uploadedfile import SimpleUploadedFile
 from django.test import SimpleTestCase, TestCase
 
-from .services import data_service, distribution_service, probability_service, stats_service
+from .services import data_service, distribution_service, probability_service, stats_service, visualization_service
 
 
 class DataServiceTests(SimpleTestCase):
@@ -42,12 +45,33 @@ class DataServiceTests(SimpleTestCase):
         self.assertEqual(preview['columns'], ['valeur'])
         self.assertEqual(data_service.extract_column_data_from_file(file, 'valeur'), ([12, 15, 18], None))
 
+    def test_single_column_csv_preserves_french_decimals(self):
+        file = SimpleUploadedFile('notes.csv', b'note\n12,5\n-14,75\n18\n')
+        preview = data_service.inspect_uploaded_file(file)
+        self.assertEqual(preview['numeric_columns'], ['note'])
+        self.assertEqual(preview['preview_rows'][0]['note'], '12,5')
+        self.assertEqual(data_service.extract_column_data_from_file(file, 'note'), ([12.5, -14.75, 18], None))
+
     def test_nonfinite_import_values_are_excluded(self):
         file = SimpleUploadedFile('notes.csv', b'note\n12\ninf\n- inf\nNaN\n15\n')
         self.assertEqual(data_service.extract_column_data_from_file(file, 'note'), ([12, 15], None))
 
 
 class CalculationTests(SimpleTestCase):
+    def test_constant_series_explains_why_kde_is_unavailable(self):
+        result = visualization_service.get_visualization('kde', [5, 5, 5])
+        self.assertFalse(result['success'])
+        self.assertIn('constante', result['error'])
+
+    def test_constant_series_has_no_defined_pearson_correlation(self):
+        for chart in ('heatmap', 'scatter'):
+            with self.subTest(chart=chart):
+                result = visualization_service.get_visualization(chart, [5] * 7, {'mode': 'lag'})
+                self.assertTrue(result['success'], result['error'])
+                message = ' '.join(result['interpretation']['points'])
+                self.assertIn('non définie', message)
+                self.assertNotIn('nan', message.lower())
+
     def test_course_statistics(self):
         central = stats_service.calculate_central_tendencies(data_service.DEFAULT_DATASET)
         variability = stats_service.calculate_variability(data_service.DEFAULT_DATASET)
@@ -93,6 +117,12 @@ class CalculationTests(SimpleTestCase):
         self.assertEqual(result['p_b_given_a_percent'], 'Non définie')
         self.assertIn('non définie', result['bayes']['calculation_latex'])
 
+    def test_conditional_tree_uses_latex_primes_for_complements(self):
+        branches = probability_service.calculate_conditional_probabilities()['tree_branches']
+        self.assertEqual([b['expr'] for b in branches], [
+            r"P(B \cap A)", r"P(B \cap A')", r"P(B' \cap A)", r"P(B' \cap A')",
+        ])
+
 
 class ModuleRegressionTests(TestCase):
     @classmethod
@@ -101,6 +131,35 @@ class ModuleRegressionTests(TestCase):
 
     def setUp(self):
         self.client.force_login(self.user)
+
+    def test_dashboard_links_follow_student_permissions(self):
+        student = get_user_model().objects.create_user('eleve')
+        student.user_permissions.set(Permission.objects.filter(
+            content_type__app_label='accounts', codename__in=['access_dashboard', 'access_linear_algebra']))
+        self.client.force_login(student)
+        page = self.client.get('/')
+        self.assertContains(page, 'Découvrir les 7 leçons')
+        for link in ('/tendances-centrales/', '/tendances-variabilite/', '/visualisations/'):
+            self.assertNotContains(page, f'href="{link}"')
+
+    def test_algebra_page_editor_keeps_active_series(self):
+        self.client.post('/api/data/manual/', {'data_text': '12,5 15,75'})
+        response = self.client.get('/algebre-lineaire/')
+        self.assertContains(response, '>12.5, 15.75</textarea>')
+
+    def test_styles_scripts_and_math_fonts_available_locally(self):
+        html = self.client.get('/algebre-lineaire/gauss/').content.decode()
+        urls = re.findall(r'<(?:link|script)\b[^>]*(?:src|href)="([^"]+)"', html)
+        self.assertIn('/static/stat_app/statlab.css', urls)
+        self.assertIn('/static/stat_app/katex/katex.min.js', urls)
+        for url in urls:
+            self.assertTrue(url.startswith('/static/'), url)
+            self.assertTrue(finders.find(url.removeprefix('/static/')), url)
+        css = Path(finders.find('stat_app/katex/katex.min.css')).read_text(encoding='utf-8')
+        fonts = re.findall(r'url\((fonts/[^)]+)\)', css)
+        self.assertTrue(fonts)
+        for font in fonts:
+            self.assertTrue(finders.find('stat_app/katex/' + font), font)
 
     def test_probability_number_fields_use_html_decimal_format(self):
         for url in ['/probabilite-conditionnelle/', '/lois-de-probabilite/?law=binomial']:
@@ -137,6 +196,12 @@ class ModuleRegressionTests(TestCase):
                 response = self.client.post('/api/data/' + action + '/', params)
                 self.assertFalse(response.json()['success'])
                 self.assertEqual(self.client.session['dataset'], [1, 2, 3])
+
+    def test_individual_edit_preserves_other_observations(self):
+        self.client.post('/api/data/manual/', {'data_text': '12,555 14,75 18'})
+        response = self.client.post('/api/data/edit/', {'index': 1, 'value': '15,25'})
+        self.assertTrue(response.json()['success'])
+        self.assertEqual(self.client.session['dataset'], [12.555, 15.25, 18])
 
     def test_invalid_query_parameters_do_not_crash_modules(self):
         queries = [

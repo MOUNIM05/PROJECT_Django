@@ -110,7 +110,9 @@ def _read_uploaded_dataframe(uploaded_file):
         try:
             delimiter = csv.Sniffer().sniff(header, delimiters=',;\t|').delimiter
         except csv.Error:
-            delimiter = ','  # Includes ordinary single-column CSV files.
+            # A header without a separator denotes a single column. A comma
+            # in a later row may be a decimal mark, e.g. "note\n12,5\n14,5".
+            delimiter = ';'
         return pd.read_csv(io.StringIO(text), sep=delimiter)
     if filename.endswith(('.xlsx', '.xls')):
         return pd.read_excel(io.BytesIO(content))

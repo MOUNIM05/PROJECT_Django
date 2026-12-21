@@ -7,7 +7,8 @@ Django 5.2.18, depuis l'environnement `.venv` de `DjangoProjectv2`.
 
 - `manage.py check` : aucune erreur.
 - `manage.py makemigrations --check --dry-run` : aucune migration manquante.
-- `manage.py test` : **56 tests réussis** (36 existants et 20 ajoutés).
+- `manage.py test` : **100 tests réussis** (36 comptes, 28 statistiques et
+  probabilités, 36 algèbre linéaire).
 - `pip check` : aucune dépendance incohérente.
 - Compilation Python : réussie.
 - Démarrage réel du serveur : `/login/` répond HTTP 200 ; un visiteur anonyme
@@ -16,13 +17,30 @@ Django 5.2.18, depuis l'environnement `.venv` de `DjangoProjectv2`.
 - Les sept téléchargements PNG et l'export Excel sont couverts par les tests.
 - Les deux fichiers `samples/` sont lisibles et leurs colonnes numériques
   peuvent être extraites.
-- Syntaxe JavaScript : 12 scripts distincts vérifiés avec Node sur 10 pages
-  rendues par Django.
+- Les scripts d’import et des leçons passent `node --check`.
+- Les ressources statiques locales sont disponibles avec `collectstatic`.
 
 Les tests utilisent une base temporaire. Aucun compte de démonstration
 ni mot de passe par défaut n'a été ajouté à la base de travail.
 
+## Contrôles dans le navigateur
+
+Chrome a chargé l’application sur un serveur local avec une base temporaire,
+un profil isolé et les requêtes externes bloquées. Les contrôles ont utilisé
+des fenêtres de 1 366 × 820 et 390 × 820 pixels.
+
+- Connexion, menu mobile, tableau de bord et modules pédagogiques.
+- Prévisualisation Excel, remplacement par un CSV sans colonne numérique,
+  puis import de décimaux français depuis un CSV à une seule colonne.
+- Huit lois, vue des sept graphiques et formules de l’arbre des probabilités.
+- Sept calculateurs et quatorze exercices testés avec leurs réponses attendues.
+
 ## Corrections effectuées
+
+- Les raccourcis du tableau de bord respectent les permissions de chaque compte.
+- Une nouvelle sélection de fichier masque immédiatement l’ancien aperçu.
+- Une corrélation indéfinie reste distincte de zéro. Le module de densité explique
+  pourquoi il ne peut pas estimer de courbe pour une série constante.
 
 - Lecture des décimaux français et des séparateurs mixtes.
 - Import CSV français et CSV à une seule colonne, avec le même décodage
@@ -41,16 +59,33 @@ ni mot de passe par défaut n'a été ajouté à la base de travail.
 - Formule du tirage sans remise et zone ombrée de la loi uniforme corrigées.
 - Instructions d'installation et catalogue des graphiques actualisés.
 
+## Chapitre 3 — Algèbre linéaire
+
+- Sept leçons avec définitions, méthodes, applications en IA, exemples corrigés,
+  calculateurs et quatorze exercices ; les pages et les API sont testées.
+- Calculs exacts pour Gauss, produits matriciels, produit scalaire, déterminant,
+  inverse et espaces propres ; les vérifications AX = B, AA⁻¹ = I, Av = λv et
+  l’orthogonalité du résidu de projection sont couvertes par les tests.
+- Cas couverts : échanges de lignes, systèmes incompatibles ou paramétrés,
+  matrices singulières, vecteurs nuls, valeurs propres complexes, répétées ou
+  nulles, matrice non diagonalisable et approximation numérique des cubiques.
+- Les résultats exacts dépassant l’échelle numérique du graphique restent
+  disponibles ; l’interface explique l’absence de représentation dans ce cas.
+- Dimensions et expressions bornées ; les saisies invalides sont rejetées.
+- Formulaires sans JavaScript, préréglages, corrections, accès refusés,
+  révocation en session et CSRF vérifiés. Les calculs préservent la série statistique.
+- Migration `accounts.0003_linear_algebra_access` appliquée à la base locale.
+
 ## Installation chez le destinataire
 
 Suivre le [README](../README.md) : installer les dépendances, lancer
 `migrate`, puis `createsuperuser` avant `runserver`.
 Utiliser l'environnement Python situé **dans `DjangoProjectv2`**.
 
-Une connexion Internet est nécessaire aux styles Tailwind et aux formules
-KaTeX chargés depuis des CDN. L'envoi réel d'emails exige une configuration
-SMTP ; les tests email utilisent une boîte en mémoire.
+Une connexion Internet sert au téléchargement initial des dépendances Python.
+Les ressources de l’interface sont incluses. L’envoi réel d’emails exige une
+configuration SMTP. Les tests email utilisent une boîte en mémoire.
 
-Ce contrôle vérifie le fonctionnement technique et les cas mathématiques
-couverts par les tests. Il ne comprend pas une revue visuelle complète dans
-un navigateur ni une validation contre un barème de professeur non fourni.
+La taille mobile a été simulée sous Chrome sur ordinateur. Ces vérifications
+ne couvrent pas tous les appareils, les autres navigateurs ou un éventuel
+barème pédagogique qui n’a pas été fourni.

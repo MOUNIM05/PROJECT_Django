@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'stat_app',
     'accounts.apps.AccountsConfig',
+    'linear_algebra.apps.LinearAlgebraConfig',
 ]
 
 MIDDLEWARE = [
@@ -114,6 +115,7 @@ USE_I18N = True
 USE_TZ = True
 
 STATIC_URL = '/static/'
+STATIC_ROOT = BASE_DIR / '.cache' / 'static'
 STATICFILES_DIRS = []
 
 # File upload limits

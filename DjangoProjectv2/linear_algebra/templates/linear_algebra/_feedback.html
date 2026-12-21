@@ -1,0 +1,2 @@
+<div class="la-feedback {% if feedback.correct %}la-feedback-correct{% else %}la-feedback-incorrect{% endif %}"><strong>{% if feedback.correct %}✓ Bonne réponse !{% else %}Essayez encore : cette réponse est incorrecte.{% endif %}</strong><p>Réponse attendue : \({{ feedback.expected_latex }}\)</p><div>\[{{ feedback.explanation }}\]</div></div>
+<details class="la-correction"><summary>Consulter la correction complète</summary>{% include 'linear_algebra/_result.html' with result=feedback.worked %}</details>
