@@ -1,5 +1,10 @@
 # Plateforme Éducative de Statistiques & Probabilités
 
+La **[présentation principale du projet](../README.md)** explique les objectifs,
+les modules, l'architecture, un exemple de résultats et l'installation sous
+Windows, Linux et macOS. Ce document complète cette présentation avec le détail
+des fonctionnalités et les commandes depuis le dossier de l'application.
+
 Application web moderne, interactive et complète développée en **Python** & **Django**, spécialement conçue pour les étudiants afin de maîtriser les concepts, les formules et les calculs fondamentaux de la statistique descriptive et des probabilités.
 
 L'application s'appuie directement sur le cours de référence : **Chapitre 1 — Fondements mathématiques de l'IA : Statistiques et probabilité (Pr. CHADI)**.
