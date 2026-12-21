@@ -1,0 +1,10 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.zip
+.env
+.django-secret-key
+db.sqlite3
+db.sqlite3-*
+*.log

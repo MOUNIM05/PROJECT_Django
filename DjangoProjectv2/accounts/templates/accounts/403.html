@@ -1,0 +1,3 @@
+{% extends 'stat_app/base.html' %}
+{% block page_title %}Accès non autorisé{% endblock %}
+{% block content %}<section class="account-card text-center py-16"><p class="text-brand-600 text-5xl font-black mb-4">403</p><h3 class="font-bold text-xl mb-3">Cet espace ne vous est pas accessible</h3><p class="text-slate-500 mb-6">{{ denied_reason }}</p><a class="account-primary" href="{% url 'accounts:home' %}">Retour à mon espace</a></section>{% endblock %}

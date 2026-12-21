@@ -1,0 +1,8 @@
+{% extends 'stat_app/base.html' %}
+{% block page_title %}Mon profil{% endblock %}
+{% block page_subtitle %}Vos informations personnelles et la sécurité de votre compte{% endblock %}
+{% block content %}
+<div class="grid lg:grid-cols-3 gap-6"><section class="account-card"><div class="w-16 h-16 rounded-2xl bg-brand-100 text-brand-700 flex items-center justify-center text-2xl font-bold mb-4">{{ user.username|first|upper }}</div><h3 class="text-xl font-bold">{{ user.get_full_name|default:user.username }}</h3><p class="text-sm text-slate-500">@{{ user.username }}</p><span class="inline-block my-4 px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-semibold">{% if is_administrator %}Administrateur{% else %}Étudiant{% endif %}</span><p class="text-xs text-slate-500">Inscrit le {{ user.date_joined|date:'d/m/Y' }}</p><a class="account-nav mt-4" href="{% url 'accounts:password_change' %}">Modifier mon mot de passe →</a></section>
+<section class="account-card lg:col-span-2"><h3 class="font-bold text-lg mb-2">Informations personnelles</h3><p class="text-sm text-slate-500">Votre identifiant et vos accès sont gérés par l’administrateur.</p><form method="post" class="account-form">{% csrf_token %}{% include 'accounts/_form_fields.html' %}<button class="account-primary">Enregistrer les modifications</button></form></section></div>
+<section class="account-card mt-6"><h3 class="font-bold mb-3">Mes modules autorisés</h3><div class="flex flex-wrap gap-2">{% for link in module_links %}<a class="px-3 py-2 rounded-lg bg-brand-50 text-brand-700 text-sm" href="{% url link.url %}">{{ link.label }}</a>{% empty %}<p class="text-sm text-slate-500">Aucun module attribué. Contactez votre administrateur.</p>{% endfor %}</div></section>
+{% endblock %}

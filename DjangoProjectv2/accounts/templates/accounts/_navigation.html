@@ -1,0 +1,16 @@
+{% if user.is_authenticated %}
+<p class="px-3 pt-2 pb-3 text-xs font-semibold text-slate-400 uppercase tracking-wider">Mon espace</p>
+{% if is_administrator %}
+{% if perms.accounts.view_admin_dashboard %}<a href="{% url 'accounts:admin_dashboard' %}" class="account-nav">Vue administrateur</a>{% endif %}
+{% if perms.accounts.manage_students %}<a href="{% url 'accounts:students' %}" class="account-nav">Comptes étudiants</a>{% endif %}
+{% if perms.accounts.view_admin_dashboard %}<a href="{% url 'accounts:roles' %}" class="account-nav">Rôles et accès</a>{% endif %}
+{% if perms.accounts.manage_platform %}<a href="{% url 'accounts:settings' %}" class="account-nav">Inscriptions</a>{% endif %}
+<div class="my-3 border-t border-slate-100"></div>
+{% endif %}
+{% for link in module_links %}
+<a href="{% url link.url %}" class="account-nav {% if request.resolver_match.view_name == link.url %}bg-brand-50 text-brand-700 font-semibold{% endif %}">{{ link.label }}</a>
+{% empty %}<p class="px-3 py-2 text-xs text-slate-500">Aucun module attribué. Contactez votre administrateur.</p>{% endfor %}
+<div class="my-3 border-t border-slate-100"></div>
+<a href="{% url 'accounts:profile' %}" class="account-nav">Mon profil</a>
+<a href="{% url 'accounts:password_change' %}" class="account-nav">Modifier mon mot de passe</a>
+{% else %}<a href="{% url 'accounts:login' %}" class="account-nav">Se connecter</a>{% endif %}

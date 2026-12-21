@@ -1,0 +1,7 @@
+{% extends 'accounts/auth_base.html' %}
+{% block title %}Connexion{% endblock %}
+{% block content %}
+<h2>Bienvenue sur StatLab</h2><p class="muted">Connectez-vous à votre espace personnel.</p>
+<form method="post" class="account-form">{% csrf_token %}<input type="hidden" name="next" value="{{ next }}">{% include 'accounts/_form_fields.html' %}<button class="primary">Se connecter</button></form>
+<div class="auth-links">{% if email_available %}<a href="{% url 'accounts:password_reset' %}">Mot de passe oublié ?</a>{% endif %}{% if registration_enabled %}<a href="{% url 'accounts:register' %}">Créer un compte étudiant</a>{% endif %}</div>
+{% endblock %}
